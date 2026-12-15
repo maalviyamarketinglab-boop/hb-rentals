@@ -1,0 +1,57 @@
+backend:
+  name: git-gateway
+  branch: main
+
+site_url: /
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "site"
+    label: "HB Rental"
+    files:
+      - name: "listings"
+        label: "Properties"
+        file: "content/listings.json"
+        fields:
+          - label: "Properties"
+            name: "properties"
+            label_singular: "property"
+            widget: "list"
+            add_to_top: true
+            summary: "{{fields.title}} · {{fields.locality}} · {{fields.status}}"
+            fields:
+              - { label: "Listing title", name: "title", widget: "string", hint: "e.g. Sea-facing 3 BHK, Bandra West" }
+              - { label: "Listed for", name: "kind", widget: "select", options: [{ label: "Rent", value: "rent" }, { label: "Sale", value: "sale" }], default: "rent" }
+              - { label: "Property type", name: "type", widget: "select", options: ["Flat", "House"], default: "Flat" }
+              - { label: "BHK (0 = 1 RK)", name: "bhk", widget: "number", value_type: "int", min: 0, max: 10, default: 2 }
+              - { label: "Bathrooms", name: "baths", widget: "number", value_type: "int", min: 1, max: 10, default: 2 }
+              - { label: "Rent per month or sale price (₹)", name: "price", widget: "number", value_type: "int", min: 0 }
+              - { label: "Deposit (rent) or maintenance per month (sale) (₹)", name: "deposit", widget: "number", value_type: "int", min: 0, required: false }
+              - { label: "Area (sq ft)", name: "area", widget: "number", value_type: "int", min: 0, required: false }
+              - { label: "Locality", name: "locality", widget: "string" }
+              - { label: "City", name: "city", widget: "string" }
+              - { label: "Address / landmark", name: "address", widget: "string", required: false, hint: "Shown to visitors. Keep the flat number private until a visit is confirmed." }
+              - { label: "Floor", name: "floor", widget: "string", required: false, hint: "e.g. 12 of 30" }
+              - { label: "Furnishing", name: "furnishing", widget: "select", options: ["Fully furnished", "Semi-furnished", "Unfurnished"], default: "Semi-furnished" }
+              - { label: "Preferred tenants", name: "tenants", widget: "select", options: ["Anyone", "Family", "Bachelors", "Company lease"], default: "Anyone" }
+              - { label: "Available from", name: "available", widget: "datetime", date_format: "DD MMM YYYY", time_format: false, format: "YYYY-MM-DD", required: false }
+              - { label: "Amenities", name: "amenities", widget: "select", multiple: true, required: false, options: ["Lift", "Parking", "Power backup", "Security", "Gym", "Swimming pool", "Club house", "Gated society", "Wi-Fi", "Air conditioning", "Modular kitchen", "Balcony", "Sea view", "Pet friendly", "Water 24x7"] }
+              - { label: "Description", name: "desc", widget: "text", required: false }
+              - label: "Photos (first one is the cover)"
+                name: "photos"
+                widget: "list"
+                required: false
+                field: { label: "Photo", name: "image", widget: "image" }
+              - { label: "Status", name: "status", widget: "select", options: [{ label: "Live", value: "active" }, { label: "Rented / sold", value: "rented" }, { label: "Hidden", value: "hidden" }], default: "active" }
+              - { label: "Show in Most viewed", name: "featured", widget: "boolean", default: false, required: false }
+      - name: "settings"
+        label: "Site settings"
+        file: "content/settings.json"
+        fields:
+          - { label: "WhatsApp number (with country code, e.g. 919876543210)", name: "whatsapp", widget: "string", required: false }
+          - { label: "Phone shown on the site", name: "phone", widget: "string", required: false }
+          - { label: "Email shown on the site", name: "email", widget: "string", required: false }
+          - { label: "Office address", name: "address", widget: "string", required: false }
+          - { label: "Hero photo (wide exterior photo looks best)", name: "hero_image", widget: "image", required: false }
+          - { label: "Photo for 'The easiest method' section", name: "section_image", widget: "image", required: false }
