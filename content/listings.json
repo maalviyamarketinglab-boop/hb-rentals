@@ -1,6 +1,115 @@
 {
   "properties": [
     {
+      "title": "Sea-facing 3 BHK with balcony",
+      "kind": "rent",
+      "type": "Flat",
+      "bhk": 3,
+      "baths": 3,
+      "price": 185000,
+      "deposit": 1000000,
+      "area": 1650,
+      "locality": "Bandra West",
+      "city": "Mumbai",
+      "address": "Carter Road",
+      "floor": "14 of 22",
+      "furnishing": "Fully furnished",
+      "tenants": "Family",
+      "available": "2027-01-05",
+      "amenities": [
+        "Lift",
+        "Parking",
+        "Power backup",
+        "Security",
+        "Gym",
+        "Sea view",
+        "Balcony",
+        "Air conditioning",
+        "Modular kitchen"
+      ],
+      "desc": "Bright corner flat with an open living and dining area, a balcony facing the sea and a fully fitted kitchen. Walking distance to cafés and the promenade.\n\nSample listing with stock photos. Replace it with a real property from /admin.",
+      "featured": true,
+      "photos": [
+        "/images/uploads/bandra-1.jpg",
+        "/images/uploads/bandra-2.jpg",
+        "/images/uploads/bandra-3.jpg",
+        "/images/uploads/bandra-4.jpg",
+        "/images/uploads/bandra-5.jpg"
+      ],
+      "status": "active"
+    },
+    {
+      "title": "Lake-view 2 BHK in gated society",
+      "kind": "rent",
+      "type": "Flat",
+      "bhk": 2,
+      "baths": 2,
+      "price": 72000,
+      "deposit": 300000,
+      "area": 980,
+      "locality": "Powai",
+      "city": "Mumbai",
+      "address": "Hiranandani Gardens",
+      "floor": "9 of 18",
+      "furnishing": "Semi-furnished",
+      "tenants": "Anyone",
+      "available": "",
+      "amenities": [
+        "Lift",
+        "Parking",
+        "Power backup",
+        "Security",
+        "Gym",
+        "Swimming pool",
+        "Club house",
+        "Gated society",
+        "Balcony"
+      ],
+      "desc": "Airy 2 BHK with lake views, wardrobes in both bedrooms and a modular kitchen. Clubhouse, pool and gym in the society.\n\nSample listing with stock photos. Replace it with a real property from /admin.",
+      "featured": true,
+      "photos": [
+        "/images/uploads/powai-1.jpg",
+        "/images/uploads/powai-2.jpg",
+        "/images/uploads/powai-3.jpg",
+        "/images/uploads/powai-4.jpg",
+        "/images/uploads/powai-5.jpg"
+      ],
+      "status": "active"
+    },
+    {
+      "title": "Cosy 1 BHK near metro",
+      "kind": "rent",
+      "type": "Flat",
+      "bhk": 1,
+      "baths": 1,
+      "price": 42000,
+      "deposit": 150000,
+      "area": 560,
+      "locality": "Andheri West",
+      "city": "Mumbai",
+      "address": "Near DN Nagar metro",
+      "floor": "5 of 12",
+      "furnishing": "Semi-furnished",
+      "tenants": "Bachelors",
+      "available": "",
+      "amenities": [
+        "Lift",
+        "Power backup",
+        "Security",
+        "Water 24x7",
+        "Wi-Fi"
+      ],
+      "desc": "Compact, well-lit 1 BHK five minutes from the metro, ideal for working professionals.\n\nSample listing with stock photos. Replace it with a real property from /admin.",
+      "featured": false,
+      "photos": [
+        "/images/uploads/andheri-1.jpg",
+        "/images/uploads/andheri-2.jpg",
+        "/images/uploads/andheri-3.jpg",
+        "/images/uploads/andheri-4.jpg"
+      ],
+      "status": "active"
+    },
+    {
       "title": "Bright 2 BHK near metro",
       "kind": "rent",
       "type": "Flat",
@@ -16,11 +125,25 @@
       "furnishing": "Semi-furnished",
       "tenants": "Family",
       "available": "2027-01-01",
-      "amenities": ["Lift", "Parking", "Power backup", "Security", "Gym", "Gated society"],
-      "desc": "Sample listing. Replace it with your own property from the admin page (/admin).",
-      "photos": [],
-      "status": "active",
-      "featured": true
+      "amenities": [
+        "Lift",
+        "Parking",
+        "Power backup",
+        "Security",
+        "Gym",
+        "Gated society",
+        "Balcony"
+      ],
+      "desc": "Spacious 2 BHK with a large balcony, covered parking and quick access to the IT parks.\n\nSample listing with stock photos. Replace it with a real property from /admin.",
+      "featured": true,
+      "photos": [
+        "/images/uploads/baner-1.jpg",
+        "/images/uploads/baner-2.jpg",
+        "/images/uploads/baner-3.jpg",
+        "/images/uploads/baner-4.jpg",
+        "/images/uploads/baner-5.jpg"
+      ],
+      "status": "active"
     },
     {
       "title": "Furnished 1 BHK for working professionals",
@@ -38,33 +161,123 @@
       "furnishing": "Fully furnished",
       "tenants": "Bachelors",
       "available": "",
-      "amenities": ["Lift", "Wi-Fi", "Air conditioning", "Modular kitchen", "Water 24x7"],
-      "desc": "Sample listing. Replace it with your own property from the admin page (/admin).",
-      "photos": [],
-      "status": "active",
-      "featured": false
+      "amenities": [
+        "Lift",
+        "Wi-Fi",
+        "Air conditioning",
+        "Modular kitchen",
+        "Water 24x7"
+      ],
+      "desc": "Move-in ready 1 BHK with bed, wardrobe, AC and a fitted kitchen, close to Hinjewadi.\n\nSample listing with stock photos. Replace it with a real property from /admin.",
+      "featured": false,
+      "photos": [
+        "/images/uploads/wakad-1.jpg",
+        "/images/uploads/wakad-2.jpg",
+        "/images/uploads/wakad-3.jpg"
+      ],
+      "status": "active"
     },
     {
-      "title": "3 BHK house with garden",
+      "title": "Designer 3 BHK with city views",
       "kind": "sale",
-      "type": "House",
+      "type": "Flat",
       "bhk": 3,
       "baths": 3,
-      "price": 18500000,
-      "deposit": 4500,
-      "area": 2400,
+      "price": 65000000,
+      "deposit": 18000,
+      "area": 1850,
+      "locality": "Worli",
+      "city": "Mumbai",
+      "address": "Off Annie Besant Road",
+      "floor": "21 of 40",
+      "furnishing": "Fully furnished",
+      "tenants": "Anyone",
+      "available": "",
+      "amenities": [
+        "Lift",
+        "Parking",
+        "Power backup",
+        "Security",
+        "Gym",
+        "Swimming pool",
+        "Club house",
+        "Gated society",
+        "Air conditioning"
+      ],
+      "desc": "High-floor 3 BHK with an open-plan living room, designer kitchen and skyline views, in a tower with full amenities.\n\nSample listing with stock photos. Replace it with a real property from /admin.",
+      "featured": true,
+      "photos": [
+        "/images/uploads/worli-1.jpg",
+        "/images/uploads/worli-2.jpg",
+        "/images/uploads/worli-3.jpg",
+        "/images/uploads/worli-4.jpg"
+      ],
+      "status": "active"
+    },
+    {
+      "title": "4 BHK house with private pool",
+      "kind": "sale",
+      "type": "House",
+      "bhk": 4,
+      "baths": 4,
+      "price": 42000000,
+      "deposit": 8000,
+      "area": 3600,
       "locality": "Kharadi",
       "city": "Pune",
       "address": "Kharadi bypass",
-      "floor": "G+1",
-      "furnishing": "Unfurnished",
+      "floor": "G+2",
+      "furnishing": "Semi-furnished",
       "tenants": "Anyone",
       "available": "",
-      "amenities": ["Parking", "Security", "Club house", "Swimming pool", "Pet friendly", "Balcony"],
-      "desc": "Sample listing. Replace it with your own property from the admin page (/admin).",
-      "photos": [],
-      "status": "active",
-      "featured": false
+      "amenities": [
+        "Parking",
+        "Power backup",
+        "Security",
+        "Swimming pool",
+        "Gated society",
+        "Balcony",
+        "Pet friendly"
+      ],
+      "desc": "Contemporary house with double-height living, floor-to-ceiling glass, a private pool and a landscaped lawn.\n\nSample listing with stock photos. Replace it with a real property from /admin.",
+      "featured": true,
+      "photos": [
+        "/images/uploads/kharadi-1.jpg",
+        "/images/uploads/kharadi-2.jpg",
+        "/images/uploads/kharadi-3.jpg"
+      ],
+      "status": "active"
+    },
+    {
+      "title": "3 BHK independent house with garden",
+      "kind": "rent",
+      "type": "House",
+      "bhk": 3,
+      "baths": 3,
+      "price": 145000,
+      "deposit": 600000,
+      "area": 2600,
+      "locality": "Koregaon Park",
+      "city": "Pune",
+      "address": "Lane 6",
+      "floor": "G+1",
+      "furnishing": "Semi-furnished",
+      "tenants": "Family",
+      "available": "",
+      "amenities": [
+        "Parking",
+        "Power backup",
+        "Security",
+        "Pet friendly",
+        "Balcony"
+      ],
+      "desc": "Quiet independent house with a garden, two-car garage and generous bedrooms on a leafy lane.\n\nSample listing with stock photos. Replace it with a real property from /admin.",
+      "featured": false,
+      "photos": [
+        "/images/uploads/koregaon-1.jpg",
+        "/images/uploads/koregaon-2.jpg"
+      ],
+      "status": "active"
     }
   ]
 }
