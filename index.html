@@ -96,7 +96,6 @@ body.photo .top:not(.solid) .btn.glass{background:rgba(255,255,255,.16);color:#f
     <a href="#paperwork" data-i18n="nav_pw">Rent agreement</a>
     <a href="#refer" class="navref"><svg class="i"><use href="#i-gift"/></svg><span data-i18n="nav_ref">Refer &amp; earn</span></a>
     <a href="#localities" data-i18n="nav_loc">Area guides</a>
-    <a href="#how" data-i18n="nav_how">How it works</a>
   </nav>
   <div class="tright">
     <a href="#admin" class="btn sm glass hide" id="adminLink" data-nav="admin">Admin</a>
@@ -222,7 +221,9 @@ body.photo .hstats span{color:rgba(255,255,255,.75)}
 .rc div span{color:var(--mute)}.rc div b{font-weight:500;text-align:right}
 .rc .iss b{color:#9a5b00}
 .links a{white-space:nowrap;padding:8px 10px;font-size:14px;flex-shrink:0}
-@media (max-width:1640px){.links a[data-nav="my-visits"],.links a[href="#how"]{display:none}}
+@media (max-width:1380px){.links a[data-nav="my-visits"]{display:none}}
+@media (max-width:1180px){.links a[href="#localities"]{display:none}}
+.logo .wm{white-space:nowrap}
 .links{min-width:0;overflow:hidden}.tright{flex-shrink:0}
 .navref{display:inline-flex;align-items:center;gap:6px;min-height:var(--h-sm);padding:0 var(--px-sm)!important;background:var(--acc);color:#fff!important;opacity:1!important;border-radius:999px;font-weight:500}
 .navref .i{width:16px;height:16px}
