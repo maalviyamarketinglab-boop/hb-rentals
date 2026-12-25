@@ -34,7 +34,13 @@ collections:
               - { label: "Address / landmark", name: "address", widget: "string", required: false, hint: "Shown to visitors. Keep the flat number private until a visit is confirmed." }
               - { label: "Floor", name: "floor", widget: "string", required: false, hint: "e.g. 12 of 30" }
               - { label: "Furnishing", name: "furnishing", widget: "select", options: ["Fully furnished", "Semi-furnished", "Unfurnished"], default: "Semi-furnished" }
-              - { label: "Preferred tenants", name: "tenants", widget: "select", options: ["Anyone", "Family", "Bachelors", "Company lease"], default: "Anyone" }
+              - { label: "Who can rent", name: "who", widget: "select", multiple: true, required: false, options: ["Family", "Bachelors", "Students", "Pets"] }
+              - { label: "Society rules confirmed with the society", name: "socOk", widget: "boolean", default: false, required: false }
+              - { label: "Water source", name: "water", widget: "select", required: false, options: ["AMC supply", "Borewell", "AMC + borewell", "Tanker"] }
+              - { label: "Water hours", name: "waterHrs", widget: "string", required: false }
+              - { label: "Power backup", name: "power", widget: "select", required: false, options: ["Full backup", "Lifts and common areas", "No backup"] }
+              - { label: "Parking", name: "parking", widget: "select", required: false, options: ["Covered car parking", "Open car parking", "Two-wheeler only", "No parking"] }
+              - { label: "Known issues (be honest)", name: "issues", widget: "string", required: false }
               - { label: "Available from", name: "available", widget: "datetime", date_format: "DD MMM YYYY", time_format: false, format: "YYYY-MM-DD", required: false }
               - { label: "Amenities", name: "amenities", widget: "select", multiple: true, required: false, options: ["Lift", "Parking", "Power backup", "Security", "Gym", "Swimming pool", "Club house", "Gated society", "Wi-Fi", "Air conditioning", "Modular kitchen", "Balcony", "Sea view", "Pet friendly", "Water 24x7"] }
               - { label: "Description", name: "desc", widget: "text", required: false }
@@ -43,6 +49,8 @@ collections:
                 widget: "list"
                 required: false
                 field: { label: "Photo", name: "image", widget: "image" }
+              - { label: "Video tour (optional, MP4 up to ~30 sec)", name: "video", widget: "file", required: false, media_library: { config: { multiple: false } } }
+              - { label: "Availability last confirmed", name: "verified", widget: "datetime", date_format: "DD MMM YYYY", time_format: false, format: "YYYY-MM-DD", hint: "Update this whenever you confirm the home is still available. Homes not confirmed for 14 days are hidden from the site automatically." }
               - { label: "Status", name: "status", widget: "select", options: [{ label: "Live", value: "active" }, { label: "Rented / sold", value: "rented" }, { label: "Hidden", value: "hidden" }], default: "active" }
               - { label: "Show in Most viewed", name: "featured", widget: "boolean", default: false, required: false }
       - name: "settings"
@@ -53,5 +61,14 @@ collections:
           - { label: "Phone shown on the site", name: "phone", widget: "string", required: false }
           - { label: "Email shown on the site", name: "email", widget: "string", required: false }
           - { label: "Office address", name: "address", widget: "string", required: false }
+          - { label: "Brokerage charged to tenants (months of rent). 0 = zero brokerage, empty = hide", name: "brokerage", widget: "number", value_type: "float", min: 0, max: 3, step: 0.5, required: false }
+          - { label: "Price: rent agreement drafting (₹, empty = Price on request)", name: "price_drafting", widget: "string", required: false }
+          - { label: "Price: registration help (₹)", name: "price_registration", widget: "string", required: false }
+          - { label: "Price: tenant police verification (₹)", name: "price_verification", widget: "string", required: false }
+          - { label: "Referral reward (₹ to the person who refers)", name: "ref_reward", widget: "string", required: false }
+          - { label: "Friend's discount (% off brokerage)", name: "ref_discount", widget: "string", required: false }
+          - { label: "Website link for sharing (https://...)", name: "site_url", widget: "string", required: false }
+          - { label: "GujRERA agent registration number", name: "rera", widget: "string", required: false }
+          - { label: "In business since (year)", name: "since", widget: "string", required: false }
           - { label: "Hero photo (wide exterior photo looks best)", name: "hero_image", widget: "image", required: false }
           - { label: "Photo for 'The easiest method' section", name: "section_image", widget: "image", required: false }
