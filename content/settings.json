@@ -4,5 +4,14 @@
   "email": "",
   "address": "",
   "hero_image": "/images/uploads/hero-1.jpg",
-  "section_image": "/images/uploads/kharadi-3.jpg"
+  "section_image": "/images/uploads/kharadi-3.jpg",
+  "rera": "",
+  "since": "",
+  "brokerage": null,
+  "price_drafting": "",
+  "price_registration": "",
+  "price_verification": "",
+  "ref_reward": "2000",
+  "ref_discount": "80",
+  "site_url": ""
 }
