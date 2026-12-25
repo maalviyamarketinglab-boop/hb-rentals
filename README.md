@@ -13,8 +13,17 @@
 6. Go to https://YOUR-SITE.netlify.app/admin and log in.
 
 ## Daily use
+- Every 14 days at least, open each live property in /admin and update "Availability last confirmed" (or set Status to Rented / sold). Unconfirmed homes hide themselves.
 - /admin -> HB Rental -> Properties: add, edit or remove listings and upload photos (first photo = cover). Publish.
 - /admin -> Site settings: WhatsApp number, phone, email, address, hero photo.
-- Netlify -> Forms: "visit" = visit requests, "owner-lead" = owners who want to list.
+- Netlify -> Forms: "visit" = visit requests, "owner-lead" = owners who want to list (including rent-estimator leads), "alert" = tenants who want WhatsApp alerts, "paperwork" = rent agreement and verification requests, "referral" = people who took a referral code. Visits, owner leads and paperwork requests show the referral code a friend entered in the "ref" field.
   Forms -> Form notifications -> add an email notification to get each one by email.
 - After you publish in /admin, the live site updates in about a minute.
+
+
+## Refer and earn
+Visitors get a code like HBRAVI1234 and share it on WhatsApp. Friends enter it when they book a visit,
+list a property or ask for paperwork help, or open your site with ?ref=CODE at the end of the link and it fills in by itself.
+Set the reward, the friend's discount and your website link in /admin -> Site settings.
+To pay a reward: in Netlify Forms, find the code in the "ref" field of visit or paperwork submissions,
+check the friend moved in, then pay the person in the "referral" form with that code.

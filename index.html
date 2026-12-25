@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HB Rental</title>
-<meta name="description" content="HB Rental: flats and houses for rent and sale. Browse real photos, clear pricing and book a site visit in a minute.">
+<meta name="description" content="HB Rental: flats and houses for rent and sale in Ahmedabad. Real photos, upfront move-in costs, availability checked every 14 days, rent agreement help and visits booked in a minute.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22530%20250%20475%20475%22%3E%3Crect%20x%3D%22530%22%20y%3D%22250%22%20width%3D%22475%22%20height%3D%22475%22%20rx%3D%2260%22%20fill%3D%22%23fff%22/%3E%3Cg%20fill%3D%22%23a8864f%22%3E%3Cpolygon%20points%3D%22552%2C432%20770%2C276%20982%2C430%20966%2C430%20770%2C296%20574%2C430%22/%3E%3Cpolygon%20points%3D%22893%2C325%20920%2C325%20920%2C384%20893%2C365%22/%3E%3Crect%20x%3D%22748%22%20y%3D%22352%22%20width%3D%2216%22%20height%3D%2216%22/%3E%3Crect%20x%3D%22768%22%20y%3D%22352%22%20width%3D%2216%22%20height%3D%2216%22/%3E%3Crect%20x%3D%22748%22%20y%3D%22372%22%20width%3D%2216%22%20height%3D%2216%22/%3E%3Crect%20x%3D%22768%22%20y%3D%22372%22%20width%3D%2216%22%20height%3D%2216%22/%3E%3Crect%20x%3D%22600%22%20y%3D%22426%22%20width%3D%2232%22%20height%3D%22204%22/%3E%3Crect%20x%3D%22632%22%20y%3D%22512%22%20width%3D%22116%22%20height%3D%227%22/%3E%3Crect%20x%3D%22746%22%20y%3D%22426%22%20width%3D%2232%22%20height%3D%22204%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20d%3D%22M778%2C426H850C890%2C426%20905%2C450%20905%2C472C905%2C497%20886%2C519%20850%2C519H778ZM778%2C432H845C871%2C432%20878%2C452%20878%2C472C878%2C495%20868%2C513%20845%2C513H778Z%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20d%3D%22M778%2C513H862C918%2C513%20945%2C543%20945%2C572C945%2C605%20918%2C630%20862%2C630H778ZM778%2C519H857C900%2C519%20915%2C548%20915%2C572C915%2C600%20898%2C624%20857%2C624H778Z%22/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#737373,#9a9a9a);--line:light-dark(#ebebeb,#262626);--soft:light-dark(#f5f5f3,#181818);--gold:light-dark(#111111,#f2f2f2);--goldf:light-dark(#111111,#f2f2f2);--btn:light-dark(#111111,#f2f2f2);--btn-ink:light-dark(#ffffff,#111111);--sh:light-dark(0 16px 44px rgba(0,0,0,.07),0 16px 44px rgba(0,0,0,.5))}
+:root{color-scheme:light;--acc:light-dark(#0b6b4f,#34c38f);--acc2:light-dark(#0f8a66,#5ee0ad);--acc-soft:light-dark(#e6f3ee,#12352a);--track:light-dark(#eeeeeb,#2a2a2a);--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#737373,#9a9a9a);--line:light-dark(#ebebeb,#262626);--soft:light-dark(#f5f5f3,#181818);--gold:light-dark(#111111,#f2f2f2);--goldf:light-dark(#111111,#f2f2f2);--btn:light-dark(#111111,#f2f2f2);--btn-ink:light-dark(#ffffff,#111111);--sh:light-dark(0 16px 44px rgba(0,0,0,.07),0 16px 44px rgba(0,0,0,.5))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Outfit,system-ui,sans-serif;font-weight:400;overflow-x:clip}
@@ -26,9 +26,13 @@ svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 .btn.sm{min-height:36px;padding:0 14px;font-size:14px}.btn[disabled]{opacity:.5;cursor:wait}
 .wrap{max-width:1200px;margin:0 auto;padding:0 20px}.hide{display:none!important}
 .chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-weight:500;font-size:14px}.chip[aria-pressed=true]{background:var(--btn);color:var(--btn-ink);border-color:var(--btn)}
-.dots{display:block;width:90px;height:2px;margin:0 auto 18px;background:radial-gradient(circle,var(--goldf) 1px,transparent 1.5px) 0 0/6px 2px}
+.dots{display:block;width:90px;height:2px;margin:0 auto 18px;background:radial-gradient(circle,var(--acc) 1px,transparent 1.5px) 0 0/6px 2px}
 .shead{text-align:center;margin-bottom:36px}.shead h2{font-size:clamp(32px,4vw,46px)}.shead p{color:var(--mute);margin:12px auto 0;max-width:32em}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.badge.v{background:#fff;color:#1d6b3a;display:inline-flex;gap:4px;align-items:center}.badge.v svg{width:12px;height:12px;stroke:#1d6b3a;stroke-width:2.4;fill:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style>
 <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
@@ -47,6 +51,10 @@ svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stro
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
   <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="14" r="4"/><path d="m11 11 9-9M17 5l2 2M15 7l2 2"/></symbol>
   <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1-1.2 2 1-.3 1.4c-3.6.4-7.7-3.7-7.3-7.3L10.3 7.6l1 2z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8S10.5 3.5 8 4.5 9 8 12 8zM12 8s1.5-4.5 4-3.5S15 8 12 8z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
   <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
   <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
 </svg>
@@ -67,6 +75,7 @@ nav.links a{padding:8px 14px;text-decoration:none;font-size:15px;opacity:.8}
 nav.links a.on,nav.links a:hover{opacity:1}
 nav.links a.on{font-weight:600}
 .tright{display:flex;gap:8px;align-items:center}
+.lang{width:auto;min-height:36px;padding:0 8px;border-radius:999px;font-size:13px;background:var(--bg);color:var(--ink)}body.photo .top:not(.solid) .lang{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.3)}body.photo .top:not(.solid) .lang option{color:#111}
 .top .btn.glass{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
 body.photo .top:not(.solid) .btn.glass{background:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(10px);border-color:rgba(255,255,255,.3)}
 .top.solid .btn.glass{background:var(--btn);color:var(--btn-ink);border:0}
@@ -76,13 +85,18 @@ body.photo .top:not(.solid) .btn.glass{background:rgba(255,255,255,.16);color:#f
 <header class="top" id="top"><div class="wrap">
   <a class="logo" href="#" aria-label="HB Rental home"><svg class="lm" aria-hidden="true"><use href="#logo-mark"/></svg><span class="wm">HB RENTAL</span></a>
   <nav class="links">
-    <a href="#" data-nav="home">Home</a>
-    <a href="#browse">Properties</a>
-    <a href="#localities">Localities</a>
-    <a href="#how">How it works</a>
+    <a href="#" data-nav="home" data-i18n="nav_home">Home</a>
+    <a href="#browse" data-i18n="nav_props">Properties</a>
+    <a href="#calc" data-i18n="nav_calc">Rent calculator</a>
+    <a href="#paperwork" data-i18n="nav_pw">Rent agreement</a>
+    <a href="#refer" class="navref"><svg class="i"><use href="#i-gift"/></svg><span data-i18n="nav_ref">Refer &amp; earn</span></a>
+    <a href="#localities" data-i18n="nav_loc">Area guides</a>
+    <a href="#how" data-i18n="nav_how">How it works</a>
   </nav>
   <div class="tright">
-    <button class="btn sm glass" type="button" data-owner>List property</button>
+    <a href="#admin" class="btn sm glass hide" id="adminLink" data-nav="admin">Admin</a>
+    <select id="lang" class="lang" aria-label="Language"><option value="en">EN</option><option value="gu">ગુજ</option><option value="hi">हिं</option></select>
+    <button class="btn sm glass" type="button" data-owner data-i18n="list_prop">List property</button>
   </div>
 </div></header>
 
@@ -96,6 +110,8 @@ body.photo .hero{color:#fff;background:#111}
 body.photo .hpic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.65),rgba(0,0,0,.2) 55%,rgba(0,0,0,.05)),linear-gradient(0deg,rgba(0,0,0,.4),transparent 40%)}
 .hero .wrap{position:relative;width:100%;padding-block:120px 150px}
 .hero h1{font-size:clamp(40px,6vw,72px);max-width:9em;font-weight:600}
+.hero h1,.hero p,.hero .pill,.hstats{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.hero p{animation-delay:.12s}.hero .pill{animation-delay:.22s}.hstats{animation-delay:.34s}
+.hpic img{animation:zoom 16s ease-out both}
 .hero p{max-width:30em;color:var(--mute);margin:18px 0 28px;font-size:17px;font-weight:300}
 body.photo .hero p{color:rgba(255,255,255,.85)}
 .pill{display:inline-flex;align-items:center;gap:50px;padding:0 10px 0 26px;min-height:54px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--ink);font-weight:500;cursor:pointer;text-decoration:none}
@@ -108,10 +124,10 @@ body.photo .hstats span{color:rgba(255,255,255,.75)}
 <section class="hero">
   <div class="hpic" id="hpic"><div class="ph0"></div></div>
   <div class="wrap">
-    <h1>Finding your new home is simple</h1>
-    <p>Rent or buy flats and houses with real photos, clear pricing and visits booked in a minute.</p>
-    <a class="pill" href="#browse">Explore properties <span class="r"><svg class="i"><use href="#i-arrow"/></svg></span></a>
-    <div class="hstats"><div><b id="stCount">–</b><span>Homes listed</span></div><div><b id="stLoc">–</b><span>Localities</span></div><div><b>7 days</b><span>Site visits</span></div></div>
+    <h1 data-i18n="hero_h1">Finding your new home is simple</h1>
+    <p data-i18n="hero_p">Rent or buy flats and houses with real photos, clear pricing and visits booked in a minute.</p>
+    <a class="pill" href="#browse"><span data-i18n="hero_cta">Explore properties</span> <span class="r"><svg class="i"><use href="#i-arrow"/></svg></span></a>
+    <div class="hstats"><div><b id="stCount">–</b><span data-i18n="st_homes">Homes listed</span></div><div><b id="stLoc">–</b><span data-i18n="st_locs">Localities</span></div><div><b>7 days</b><span data-i18n="st_visits">Site visits</span></div></div>
   </div>
 </section>
 
@@ -131,14 +147,14 @@ body.photo .hstats span{color:rgba(255,255,255,.75)}
 <div class="sbar wrap">
   <form class="search" id="searchForm">
     <div class="stabs" role="group" aria-label="Category">
-      <button type="button" data-cat="rent" aria-pressed="true">Rent</button>
-      <button type="button" data-cat="sale" aria-pressed="false">Buy</button>
+      <button type="button" data-cat="rent" aria-pressed="true" data-i18n="tab_rent">Rent</button>
+      <button type="button" data-cat="sale" aria-pressed="false" data-i18n="tab_buy">Buy</button>
     </div>
     <div class="sf">
-      <label>Locality or city<input id="q" type="search" placeholder="Bandra West, Mumbai"></label>
-      <label>BHK<select id="bhkTop"><option value="">Any</option><option value="1">1 RK / 1 BHK</option><option value="2">2 BHK</option><option value="3">3 BHK</option><option value="4">4+ BHK</option></select></label>
-      <label>Budget<select id="budgetTop"><option value="">Any</option></select></label>
-      <button class="btn" type="submit"><svg class="i"><use href="#i-search"/></svg>Search</button>
+      <label><span data-i18n="s_loc">Locality or city</span><input id="q" type="search" placeholder="Bodakdev, Ahmedabad"></label>
+      <label><span>BHK</span><select id="bhkTop"><option value="">Any</option><option value="1">1 RK / 1 BHK</option><option value="2">2 BHK</option><option value="3">3 BHK</option><option value="4">4+ BHK</option></select></label>
+      <label><span data-i18n="s_budget">Budget</span><select id="budgetTop"><option value="">Any</option></select></label>
+      <button class="btn" type="submit"><svg class="i"><use href="#i-search"/></svg><span data-i18n="s_btn">Search</span></button>
     </div>
   </form>
 </div>
@@ -153,8 +169,9 @@ body.photo .hstats span{color:rgba(255,255,255,.75)}
 @media(max-width:560px){.track>.card{flex-basis:86%}}
 .cnav{display:flex;align-items:center;justify-content:center;gap:16px}
 .cnav button.ar{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);display:grid;place-items:center;cursor:pointer}
-.cdots{display:flex;gap:8px}.cdots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.cdots i.on{background:var(--goldf);width:22px;border-radius:4px}
-.card{background:var(--bg);border-radius:26px;box-shadow:var(--sh);padding:12px;display:flex;flex-direction:column}
+.cdots{display:flex;gap:8px}.cdots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.cdots i.on{background:var(--acc);width:22px;border-radius:4px}
+.grid .card,.track .card{animation:up .6s cubic-bezier(.2,.7,.2,1) both}.grid .card:nth-child(3n+2),.track .card:nth-child(3n+2){animation-delay:.07s}.grid .card:nth-child(3n),.track .card:nth-child(3n){animation-delay:.14s}
+.card{position:relative;background:var(--bg);border-radius:26px;box-shadow:var(--sh);padding:12px;display:flex;flex-direction:column}
 .ph{position:relative;display:block;width:100%;aspect-ratio:4/3;border:0;padding:0;cursor:pointer;background:var(--soft);overflow:hidden;border-radius:18px}
 .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
 .card:hover .ph img{transform:scale(1.04)}
@@ -175,8 +192,90 @@ body.photo .hstats span{color:rgba(255,255,255,.75)}
 .psf{font-size:12px;color:var(--mute)}
 .go{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;display:grid;place-items:center;cursor:pointer;color:var(--gold)}
 </style>
-<section class="mv wrap" id="most">
-  <div class="shead"><span class="dots"></span><h2>Most viewed</h2><p>Hand-picked homes people are visiting this week. Book a visit straight from any listing.</p></div>
+<style>
+.trust{margin-top:34px}
+.assure{margin-top:96px}
+.atag{display:inline-flex;align-items:center;gap:8px;background:var(--acc-soft);color:var(--acc);font-weight:600;font-size:13px;padding:6px 12px;border-radius:999px;margin-bottom:14px}.atag .i{width:16px;height:16px}
+.agrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.acard{border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3vw,34px);background:var(--bg)}
+.acard.own{background:#0f1512;color:#fff;border-color:#0f1512}
+.acard h3{font-size:26px;margin:0}.asub{margin:6px 0 18px;color:var(--mute)}.acard.own .asub{color:#a9b8b0}
+.acard ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.acard li{display:grid;grid-template-columns:28px 1fr;gap:4px 12px}
+.acard li:before{content:"";grid-row:span 2;width:28px;height:28px;border-radius:50%;background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/16px no-repeat}
+.acard.own li:before{background-color:#34c38f}
+.acard li b{font-weight:600}.acard li span{font-size:14px;color:var(--mute)}.acard.own li span{color:#b9c6bf}
+.aacts{display:flex;gap:10px;justify-content:center;margin-top:24px;flex-wrap:wrap}
+@media (max-width:860px){.agrid{grid-template-columns:1fr}}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.who span{display:inline-flex;align-items:center;gap:6px;font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line)}
+.who span .i{width:14px;height:14px}.who .yes{background:var(--acc-soft);color:var(--acc);border-color:transparent}.who .no{color:var(--mute);text-decoration:line-through}
+.socok{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--acc);font-weight:500}.socok .i{width:15px;height:15px}
+.rc{border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:14px 0}
+.rc h4{margin:0 0 10px;font-size:15px;display:flex;align-items:center;gap:8px}.rc h4 .i{width:16px;height:16px;color:var(--acc)}
+.rc div{display:flex;justify-content:space-between;gap:12px;font-size:14px;padding:5px 0;border-top:1px dashed var(--line)}.rc div:first-of-type{border-top:0}
+.rc div span{color:var(--mute)}.rc div b{font-weight:500;text-align:right}
+.rc .iss b{color:#9a5b00}
+.links a{white-space:nowrap;padding:8px 10px;font-size:14px;flex-shrink:0}
+@media (max-width:1380px){.links a[data-nav="my-visits"],.links a[href="#how"]{display:none}}
+.navref{display:inline-flex;align-items:center;gap:6px;background:var(--acc);color:#fff!important;opacity:1!important;border-radius:999px;font-weight:500}
+.navref .i{width:16px;height:16px}
+.refer{margin-top:56px}
+.rcard{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;padding:clamp(24px,4vw,44px);border-radius:28px;color:#fff;background:radial-gradient(120% 140% at 0% 0%,#14946c 0%,#0b6b4f 45%,#063d2e 100%);box-shadow:0 24px 60px -24px rgba(6,61,46,.55);position:relative;overflow:hidden}
+.rcard:after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.06)}
+.rtag{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#0b6b4f;font-weight:600;font-size:13px;padding:6px 12px;border-radius:999px;letter-spacing:.02em}
+.rtag .i{width:16px;height:16px}
+.rcard h2{font-size:clamp(28px,3.6vw,42px);margin:16px 0 22px;color:#fff;line-height:1.1}
+.roffers{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.roffers div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:16px}
+.roffers b{display:block;font-size:clamp(26px,3vw,34px);font-weight:600;color:#fff}
+.roffers span{font-size:14px;opacity:.85}
+.rsteps{margin:20px 0 0;padding-left:20px;display:grid;gap:6px;font-size:15px;opacity:.92}
+.rright{background:#fff;color:#141414;border-radius:22px;padding:22px;display:grid;align-content:start;position:relative;z-index:1}
+.rright form{display:grid;gap:12px}.rright h3{margin:0;font-size:20px}
+.rright .f input{background:#fff}
+.rbtn{width:100%;justify-content:center;background:#0b6b4f!important;color:#fff!important}
+.rterms{font-size:12px;color:#6b6b6b;margin:0}
+.rcode{font-size:28px;font-weight:600;letter-spacing:.06em;text-align:center;padding:14px;border:2px dashed #0b6b4f;border-radius:16px;color:#0b6b4f;background:#e6f3ee}
+.racts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.rfab{position:fixed;left:18px;bottom:18px;z-index:40;display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:#0b6b4f;color:#fff;text-decoration:none;font-weight:600;font-size:15px;box-shadow:0 12px 30px -8px rgba(6,61,46,.6);animation:rpulse 2.6s ease-in-out infinite}
+.rfab .i{width:18px;height:18px}
+@keyframes rpulse{0%,100%{box-shadow:0 12px 30px -8px rgba(6,61,46,.6),0 0 0 0 rgba(20,148,108,.45)}50%{box-shadow:0 12px 30px -8px rgba(6,61,46,.6),0 0 0 10px rgba(20,148,108,0)}}
+@media (prefers-reduced-motion:reduce){.rfab{animation:none}}
+.rfab.away{opacity:0;pointer-events:none;transform:translateY(12px)}.rfab{transition:opacity .25s,transform .25s}
+.refok{font-size:13px;color:var(--acc);font-weight:500;margin-top:4px}
+@media (max-width:860px){.rcard{grid-template-columns:1fr}.roffers{grid-template-columns:1fr 1fr}.rfab{bottom:14px;left:14px;padding:10px 14px;font-size:14px}}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.tgrid div{display:flex;gap:12px;align-items:flex-start;padding:16px;border-radius:18px;border:1px solid var(--line)}
+.tgrid .ic{width:38px;height:38px;border-radius:12px;background:var(--acc-soft);color:var(--acc);display:grid;place-items:center;flex:none}
+.tgrid b{display:block;font-weight:600;font-size:15px}.tgrid span{color:var(--mute);font-size:13px}
+</style>
+<section class="trust wrap rv" id="trust" aria-label="Why HB Rental"><div class="tgrid" id="tgrid"></div></section>
+<section class="refer wrap rv" id="refer">
+  <div class="rcard">
+    <div class="rleft">
+      <span class="rtag"><svg class="i"><use href="#i-gift"/></svg><span data-i18n="ref_tag">Refer &amp; earn</span></span>
+      <h2 data-i18n="ref_h">Share HB Rental. You both win.</h2>
+      <div class="roffers">
+        <div><b id="refEarn">₹2,000</b><span data-i18n="ref_you">for you, for every friend who moves in</span></div>
+        <div><b id="refDisc">80% off</b><span data-i18n="ref_friend">brokerage for your friend</span></div>
+      </div>
+      <ol class="rsteps"><li>Get your code below</li><li>Share it with friends on WhatsApp</li><li>They enter it when booking a visit</li></ol>
+    </div>
+    <div class="rright" id="refBox">
+      <form id="refForm" novalidate>
+        <h3>Get your referral code</h3>
+        <label class="f">Your name<input id="refName" autocomplete="name"></label>
+        <label class="f">Mobile number<input id="refPhone" inputmode="tel" autocomplete="tel"></label>
+        <div class="err" id="rErr"></div>
+        <button class="btn rbtn" type="submit" id="refGo">Get my code</button>
+        <p class="rterms" id="refTerms"></p>
+      </form>
+    </div>
+  </div>
+</section>
+<section class="mv wrap rv" id="most">
+  <div class="shead"><span class="dots"></span><h2 data-i18n="most_h">Most viewed</h2><p data-i18n="most_p">Hand-picked homes people are visiting this week. Book a visit straight from any listing.</p></div>
   <div class="carw"><div class="track" id="track"></div>
   <div class="cnav" id="cnav"><button class="ar" type="button" data-c="-1" aria-label="Previous"><svg class="i"><use href="#i-left"/></svg></button><div class="cdots" id="cdots"></div><button class="ar" type="button" data-c="1" aria-label="Next"><svg class="i"><use href="#i-right"/></svg></button></div></div>
 </section>
@@ -197,12 +296,61 @@ body.photo .hstats span{color:rgba(255,255,255,.75)}
 .step b{font-size:18px;font-weight:600}.step p{margin:2px 0 0;color:var(--mute)}
 @media(max-width:860px){.howg{grid-template-columns:1fr;gap:36px}}
 </style>
-<section class="how wrap" id="how">
+<style>
+.calc{padding-block:40px 70px}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;align-items:start}
+.cbox{border-radius:26px;padding:26px;background:var(--soft)}
+.cres{border-radius:26px;padding:26px;background:var(--bg);box-shadow:var(--sh)}
+.cf{display:grid;gap:18px}
+.cf label{display:grid;gap:6px;font-size:14px;font-weight:500}
+.cf .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.cf .row output{font-weight:600;font-size:16px}
+.cf input[type=range]{padding:0;min-height:28px;border:0;background:none;accent-color:var(--acc)}
+.cf small{color:var(--mute);font-weight:400}
+.big{font-size:clamp(40px,6vw,60px);font-weight:600;letter-spacing:-.03em;line-height:1}.big small{font-size:16px;color:var(--mute);font-weight:400;letter-spacing:0}
+.cres .lab{font-size:14px;color:var(--mute)}
+.stack{display:flex;height:18px;border-radius:999px;overflow:hidden;margin:22px 0 12px;background:var(--track)}
+.stack i+i{box-shadow:inset 2px 0 0 var(--bg)}
+#rComf{color:var(--acc)}
+.stack i{display:block;height:100%;width:0;transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.legend{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px 16px;font-size:14px;margin:0;padding:0;list-style:none}
+.legend li{display:flex;align-items:center;gap:8px}.legend li span{flex:1;color:var(--mute)}.legend b{font-weight:600}
+.legend i{width:10px;height:10px;border-radius:3px;flex:none}
+.cnote{margin:18px 0 0;padding:14px 16px;border-radius:16px;background:var(--soft);font-size:14px}
+.cnote b{font-weight:600}
+.locfit{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.locfit span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.locfit span.no{opacity:.4;text-decoration:line-through}
+.cres .btn{margin-top:20px;width:100%}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+</style>
+<section class="calc wrap rv" id="calc">
+  <div class="shead"><span class="dots"></span><h2 data-i18n="calc_h">How much rent can you afford?</h2><p data-i18n="calc_p">Enter your monthly take-home pay and regular costs. We'll suggest a comfortable rent and show the homes that fit.</p></div>
+  <div class="cgrid">
+    <form class="cbox cf" id="calcForm" onsubmit="return false">
+      <label><span class="row">Monthly take-home salary<output id="oSal"></output></span><input type="range" id="cSal" min="10000" max="500000" step="1000" value="80000" aria-label="Monthly take-home salary"></label>
+      <label><span class="row">Other household income <small>optional</small><output id="oOth"></output></span><input type="range" id="cOth" min="0" max="300000" step="1000" value="0" aria-label="Other household income"></label>
+      <label><span class="row">Living expenses <small>food, travel, bills</small><output id="oExp"></output></span><input type="range" id="cExp" min="0" max="200000" step="500" value="20000" aria-label="Monthly living expenses"></label>
+      <label><span class="row">Loan EMIs<output id="oEmi"></output></span><input type="range" id="cEmi" min="0" max="200000" step="500" value="0" aria-label="Monthly loan EMIs"></label>
+      <label><span class="row">Save every month<output id="oSav"></output></span><input type="range" id="cSav" min="0" max="50" step="1" value="20" aria-label="Percent of income to save"></label>
+    </form>
+    <div class="cres" aria-live="polite">
+      <div class="lab">Comfortable rent</div>
+      <div class="big" id="rComf">–</div>
+      <div class="lab" id="rStretch" style="margin-top:8px"></div>
+      <div class="stack" id="rStack" role="img" aria-label="How your monthly income is split"></div>
+      <ul class="legend" id="rLegend"></ul>
+      <div class="cnote" id="rMove"></div>
+      <div class="cnote" id="rLocs"><b>Areas where a 2 BHK fits this budget</b><div class="locfit" id="rLocList"></div></div>
+      <button class="btn" type="button" id="rGo">See homes in your budget</button>
+    </div>
+  </div>
+</section>
+<section class="how wrap rv" id="how">
   <div class="howg">
     <div class="howpic" id="howpic"><div class="noimg"></div><span class="badge2"><svg viewBox="0 0 24 24"><use href="#i-home"/></svg></span></div>
     <div>
-      <h2>The easiest method to find a house</h2>
-      <p class="lead">From the first photo to the keys, one HB Rental advisor stays with you.</p>
+      <h2 data-i18n="how_h">The easiest method to find a house</h2>
+      <p class="lead" data-i18n="how_p">From the first photo to the keys, one HB Rental advisor stays with you.</p>
       <div class="steps">
         <div class="step"><span class="ic"><svg class="i"><use href="#i-search"/></svg></span><div><b>Search and shortlist</b><p>Real photos, rent or price, deposit, size and amenities, all upfront.</p></div></div>
         <div class="step"><span class="ic"><svg class="i"><use href="#i-cal"/></svg></span><div><b>Book a visit</b><p>Pick a date and a 2-hour window. We confirm by call or WhatsApp.</p></div></div>
@@ -222,8 +370,34 @@ body.photo .hstats span{color:rgba(255,255,255,.75)}
 .loc span{position:absolute;left:18px;bottom:16px;z-index:1}
 .loc b{display:block;font-size:20px;font-weight:600}.loc small{opacity:.85}
 </style>
-<section class="locs wrap" id="localities">
-  <div class="shead"><span class="dots"></span><h2>Explore by locality</h2><p>Neighbourhoods where we have homes available right now.</p></div>
+<section class="assure wrap rv" id="assure">
+  <div class="shead"><span class="atag"><svg class="i"><use href="#i-shield"/></svg>HB Assurance</span><h2>Safe for tenants. Safe for owners.</h2><p>The problems people post about every day, fixed in how we work.</p></div>
+  <div class="agrid">
+    <div class="acard">
+      <h3>For tenants</h3><p class="asub">Rent without the usual fear.</p>
+      <ul>
+        <li><b>No money before you visit</b><span>We never ask for a token or "holding amount" before you've seen the home. No paid plans, ever.</span></li>
+        <li><b>No ghost listings</b><span>Every home is re-checked every 14 days. If it isn't confirmed, it comes off the site by itself.</span></li>
+        <li><b>Who can rent, confirmed upfront</b><span>Family, bachelors, students and pets are marked on each listing, with society rules checked by us before you pay anything.</span></li>
+        <li><b>Deposit Shield</b><span>On move-in day we record dated photos and video of every room. Both sides approve it, so your deposit can't be cut for damage that was already there.</span></li>
+        <li><b>The honest details</b><span>Water source and hours, power backup, parking and known issues are listed on every home, plus the full move-in cost.</span></li>
+      </ul>
+    </div>
+    <div class="acard own">
+      <h3>For owners</h3><p class="asub">List without worrying about who moves in.</p>
+      <ul>
+        <li><b>Every tenant checked</b><span>We verify ID and workplace or college, and file the tenant registration with Gujarat Police for you.</span></li>
+        <li><b>A proper rent agreement</b><span>Clear rent, deposit, notice period, lock-in and maintenance terms, stamped correctly.</span></li>
+        <li><b>Deposit Shield protects you too</b><span>The move-in record shows the flat's condition, so real damage is easy to prove at move-out.</span></li>
+        <li><b>Your number stays private</b><span>Tenants contact us, not you. You get a progress report on WhatsApp with visits and next steps.</span></li>
+        <li><b>Pay only when it's rented</b><span>No listing fee and no paid plans. We earn only when a tenant moves in.</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="aacts"><a class="btn" href="#browse">Browse checked homes</a><button class="btn ghost" type="button" data-owner>List your property</button></div>
+</section>
+<section class="locs wrap rv" id="localities">
+  <div class="shead"><span class="dots"></span><h2 data-i18n="loc_h">Area guides</h2><p data-i18n="loc_p">Tap an area for a quick guide: typical rents, what's nearby and the homes we have there.</p></div>
   <div class="lgrid" id="lgrid"></div>
 </section>
 
@@ -235,6 +409,33 @@ body.photo .hstats span{color:rgba(255,255,255,.75)}
 .empty{border:1px dashed var(--line);border-radius:22px;padding:48px 20px;text-align:center;color:var(--mute);grid-column:1/-1}
 .empty b{display:block;color:var(--ink);font-size:20px;font-weight:600;margin-bottom:4px}
 </style>
+<style>
+.mkt{padding-block:30px 70px}
+.mgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px;align-items:start}
+.mfacts{display:grid;gap:14px}
+.mfacts div{border-radius:22px;background:var(--soft);padding:18px 20px}.mfacts div:first-child{background:var(--acc);color:light-dark(#ffffff,#06261b)}.mfacts div:first-child span{color:inherit;opacity:.82}
+.mfacts b{display:block;font-size:34px;font-weight:600;letter-spacing:-.02em;line-height:1.1}.mfacts span{color:var(--mute);font-size:14px}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:120px minmax(0,1fr) 92px;gap:12px;align-items:center;font-size:14px}
+.bar .t{height:30px;border-radius:10px;background:var(--track);overflow:hidden}
+.bar .t i{display:block;height:100%;width:0;border-radius:10px;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.bar.avg .t i{background:repeating-linear-gradient(135deg,var(--mute) 0 6px,transparent 6px 10px),var(--track);outline:1.5px solid var(--mute);outline-offset:-1.5px}
+.bar:first-child b{color:var(--acc)}
+.bar b{font-weight:600;text-align:end}.bar small{display:block;color:var(--mute);font-weight:400;text-align:end}
+.msrc{color:var(--mute);font-size:13px;margin-top:16px}
+@media(max-width:860px){.mgrid{grid-template-columns:1fr}.bar{grid-template-columns:96px minmax(0,1fr) 84px}}
+</style>
+<section class="mkt wrap rv" id="market">
+  <div class="shead"><span class="dots"></span><h2>Bodakdev rents run about 23% above the Ahmedabad average</h2><p>What a typical 1,100 sq ft 2 BHK costs to rent in each area, from current per-square-foot rates.</p></div>
+  <div class="mgrid">
+    <div class="mfacts">
+      <div><b>₹22/sq ft</b><span>average monthly rent across Ahmedabad</span></div>
+      <div><b>≈₹24,200</b><span>for a typical 1,100 sq ft 2 BHK at the city average</span></div>
+      <div><b>2 months</b><span>of rent is the usual refundable security deposit</span></div>
+    </div>
+    <div><div class="bars" id="bars"></div><p class="msrc">Rates: Square Yards average rents per sq ft, March 2026. Monthly figures are estimates for a 1,100 sq ft flat; actual rents vary with building, floor and furnishing.</p></div>
+  </div>
+</section>
 <section class="list wrap" id="browse">
   <div class="shead"><span class="dots"></span><h2 id="listTitle">Homes for rent</h2><p id="listSub">Loading listings…</p></div>
   <div class="filters" role="group" aria-label="Filters">
@@ -242,6 +443,7 @@ body.photo .hstats span{color:rgba(255,255,255,.75)}
     <select id="fFurn" aria-label="Furnishing"><option value="">Any furnishing</option><option>Fully furnished</option><option>Semi-furnished</option><option>Unfurnished</option></select>
     <select id="fType" aria-label="Property type"><option value="">Flat or house</option><option>Flat</option><option>House</option></select>
     <select id="fBudget" aria-label="Budget"><option value="">Any budget</option></select>
+    <select id="fOffice" aria-label="Near my office"><option value="">Near my office…</option></select>
     <select id="fSort" aria-label="Sort"><option value="new">Newest first</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select>
     <button class="chip" type="button" id="fClear">Clear</button>
   </div>
@@ -255,9 +457,84 @@ body.photo .hstats span{color:rgba(255,255,255,.75)}
 .cta p{color:var(--mute);margin:10px 0 0}
 @media(max-width:760px){.cta .wrap{grid-template-columns:1fr}}
 </style>
-<section class="cta"><div class="wrap">
-  <div><h2>Own a property? <em>List it with HB Rental.</em></h2><p>Share a few details and our team will call you to photograph, price and list it.</p></div>
-  <button class="btn gold" type="button" data-owner>List your property <svg class="i"><use href="#i-arrow"/></svg></button>
+<style>
+.est{padding-block:20px 70px}
+.egrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.ebox{border-radius:26px;padding:26px;background:var(--soft);display:grid;gap:14px}
+.ebox .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.eres{border-radius:26px;padding:26px;background:var(--acc);color:light-dark(#fff,#06261b)}
+.eres .lab{opacity:.85;font-size:14px}.eres .big small{color:inherit;opacity:.8}
+.eres p{opacity:.9;font-size:14px;margin:10px 0 0}
+.eres form{display:grid;gap:10px;margin-top:20px}.eres input{border:0}
+.eres .btn{background:light-dark(#fff,#06261b);color:light-dark(#0b6b4f,#34c38f)}
+.eres .err{color:light-dark(#ffe3df,#8b1a10)}
+@media(max-width:860px){.egrid{grid-template-columns:1fr}}
+.alerts{background:var(--soft);padding-block:56px}
+.agrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px;align-items:center}
+.agrid h2{font-size:clamp(28px,3.4vw,40px)}.agrid>div>p{color:var(--mute)}
+.aform{display:grid;gap:12px;background:var(--bg);border-radius:24px;padding:22px;box-shadow:var(--sh)}
+.aform .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.areas{display:flex;flex-wrap:wrap;gap:6px}.areas .chip{min-height:34px;padding:0 12px;font-size:13px}
+@media(max-width:860px){.agrid{grid-template-columns:1fr}}
+</style>
+<section class="alerts rv" id="alerts"><div class="wrap agrid">
+  <div><span class="dots" style="margin:0 0 18px"></span><h2 data-i18n="alert_h">Didn't find the right home? Get WhatsApp alerts</h2><p data-i18n="alert_p">Tell us your budget and areas. We'll message you as soon as a matching home is listed.</p></div>
+  <form class="aform" id="alForm" novalidate>
+    <div class="two"><label class="f">Looking to<select id="aKind"><option value="rent">Rent</option><option value="sale">Buy</option></select></label><label class="f">BHK<select id="aBhk"><option value="">Any</option><option value="1">1 RK / 1 BHK</option><option value="2">2 BHK</option><option value="3">3 BHK</option><option value="4">4+ BHK</option></select></label></div>
+    <label class="f">Maximum budget (₹)<input id="aMax" inputmode="numeric" placeholder="e.g. 30000 per month, or 8000000 to buy"></label>
+    <div class="f"><b style="font-size:14px;font-weight:500">Preferred areas <small style="color:var(--mute);font-weight:400">tap any</small></b><div class="areas" id="aAreas"></div></div>
+    <div class="two"><label class="f">Your name<input id="aName" autocomplete="name"></label><label class="f">WhatsApp number<input id="aPhone" inputmode="tel" autocomplete="tel"></label></div>
+    <div class="err" id="aErr"></div><button class="btn" type="submit" id="aGo">Get alerts on WhatsApp</button>
+  </form>
+</div></section>
+<style>
+.pw{padding-block:64px 40px}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:22px}
+.svc label{position:relative;display:grid;gap:6px;padding:22px;border-radius:22px;border:1.5px solid var(--line);cursor:pointer;background:var(--bg);transition:border-color .2s,box-shadow .2s}
+.svc label:has(input:checked){border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-soft)}
+.svc input{position:absolute;right:18px;top:18px;width:20px;height:20px;min-height:0;accent-color:var(--acc)}
+.svc .ic{width:44px;height:44px;border-radius:14px;background:var(--acc-soft);color:var(--acc);display:grid;place-items:center}
+.svc b{font-size:18px;font-weight:600}.svc span{color:var(--mute);font-size:14px}.svc strong{font-weight:600;color:var(--acc);margin-top:6px}
+.pwf{display:grid;grid-template-columns:repeat(6,minmax(0,1fr)) auto;gap:10px;align-items:end;background:var(--soft);padding:16px;border-radius:22px}
+@media(max-width:960px){.svc{grid-template-columns:1fr}.pwf{grid-template-columns:1fr 1fr}.pwf .btn{grid-column:1/-1}}
+</style>
+<section class="pw wrap rv" id="paperwork">
+  <div class="shead"><span class="dots"></span><h2 data-i18n="pw_h">Rent agreement and paperwork, done for you</h2><p data-i18n="pw_p">Skip the queues. Pick what you need and our team handles the documents, appointments and follow-up.</p></div>
+  <form id="pwForm" novalidate>
+    <div class="svc" id="svcList"></div>
+    <div class="pwf">
+      <label class="f">I am<select id="pwRole"><option>Tenant</option><option>Owner</option></select></label>
+      <label class="f">Area<input id="pwArea" placeholder="e.g. Bodakdev"></label>
+      <label class="f">Move-in date<input id="pwDate" type="date"></label>
+      <label class="f">Your name<input id="pwName" autocomplete="name"></label>
+      <label class="f">Mobile number<input id="pwPhone" inputmode="tel" autocomplete="tel"></label>
+      <label class="f">Referral code<input id="pwRef" class="refin" placeholder="Optional" autocapitalize="characters"></label>
+      <button class="btn" type="submit" id="pwGo">Request help</button>
+    </div>
+    <div class="err" id="pwErr" style="margin-top:8px"></div>
+  </form>
+</section>
+<section class="est wrap rv" id="estimate">
+  <div class="shead"><span class="dots"></span><h2 data-i18n="est_h">What rent can your home get?</h2><p data-i18n="est_p">For owners: pick the area, BHK and size for an estimate from current market rates. Then list it free with us.</p></div>
+  <div class="egrid">
+    <form class="ebox" id="estForm" onsubmit="return false">
+      <label class="f">Area<select id="eLoc"></select></label>
+      <div class="two"><label class="f">Property<select id="eType"><option>Flat</option><option>House</option></select></label><label class="f">BHK<select id="eBhk"><option value="1">1 BHK</option><option value="2" selected>2 BHK</option><option value="3">3 BHK</option><option value="4">4+ BHK</option></select></label></div>
+      <div class="two"><label class="f">Size (sq ft)<input id="eArea" inputmode="numeric" value="1100"></label><label class="f">Furnishing<select id="eFurn"><option>Unfurnished</option><option selected>Semi-furnished</option><option>Fully furnished</option></select></label></div>
+    </form>
+    <div class="eres" aria-live="polite">
+      <div class="lab">Estimated rent</div><div class="big" id="eOut">–</div>
+      <p id="eNote"></p>
+      <form id="eLead" novalidate><b style="font-weight:600">Get a free listing and an exact price from our team</b>
+        <div class="ebox two" style="background:none;padding:0;gap:10px"><input id="eName" placeholder="Your name" autocomplete="name"><input id="ePhone" placeholder="Mobile number" inputmode="tel" autocomplete="tel"></div>
+        <div class="err" id="eErr"></div><button class="btn" type="submit" id="eGo">List my home free</button>
+      </form>
+    </div>
+  </div>
+</section>
+<section class="cta"><div class="wrap rv">
+  <div><h2><span data-i18n="cta_h1">Own a property?</span> <em data-i18n="cta_h2">List it with HB Rental.</em></h2><p data-i18n="cta_p">Share a few details and our team will call you to photograph, price and list it.</p></div>
+  <button class="btn gold" type="button" data-owner><span data-i18n="cta_btn">List your property</span> <svg class="i"><use href="#i-arrow"/></svg></button>
 </div></section>
 </main>
 
@@ -269,13 +546,19 @@ body.photo .hstats span{color:rgba(255,255,255,.75)}
 .vrow,.brow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;border:1px solid var(--line);border-radius:18px;padding:16px 18px}
 .vrow h3,.brow h3{font-size:18px}.vrow p,.brow p{margin:3px 0 0;color:var(--mute);font-size:14px}.brow .note{color:var(--ink);font-style:italic}
 .st{font-size:12px;font-weight:500;padding:4px 12px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
-.st.pending,.st.new{border-color:var(--goldf);color:var(--gold)}.st.confirmed,.st.contacted{background:var(--btn);color:var(--btn-ink);border-color:var(--btn)}.st.done,.st.listed{color:var(--mute)}.st.cancelled,.st.closed{color:var(--mute);text-decoration:line-through}
+.st.pending,.st.new{border-color:var(--goldf);color:var(--gold)}.st.confirmed,.st.contacted{background:var(--btn);color:var(--btn-ink);border-color:var(--btn)}.st.done,.st.listed{color:var(--mute)}.st.alert{color:#b42318;border-color:#f3c2bc;background:#fdf0ee}
+.st.cancelled,.st.closed{color:var(--mute);text-decoration:line-through}
 @media(max-width:640px){.brow{grid-template-columns:1fr}}
 </style>
+<section class="view wrap hide" id="my-visits">
+  <h2>My visits</h2>
+  <p class="sub">Visit requests you've sent from this account, with their status.</p>
+  <div class="vlist" id="myList"></div>
+</section>
 
 <style>
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 24px}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:24px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:24px}
 .kpis div{border:1px solid var(--line);border-radius:18px;padding:16px 18px}.kpis b{display:block;font-size:34px;line-height:1.1;font-weight:600}.kpis span{font-size:13px;color:var(--mute)}
 .kpis div.hot{background:var(--btn);border-color:var(--btn);color:var(--btn-ink)}.kpis div.hot span{color:inherit;opacity:.7}
 @media(max-width:700px){.kpis{grid-template-columns:1fr 1fr}}
@@ -291,6 +574,62 @@ label.f small{font-weight:400;color:var(--mute)}
 .heroprev{width:100%;aspect-ratio:16/7;border-radius:16px;overflow:hidden;background:var(--soft)}
 .heroprev img{width:100%;height:100%;object-fit:cover;display:block}
 </style>
+<section class="view wrap hide" id="admin">
+  <h2>Admin</h2>
+  <p class="sub">Only you and people you make Editors see this panel.</p>
+  <div class="kpis" id="kpis"></div>
+  <div class="tabs" role="tablist">
+    <button class="chip" data-tab="visits" aria-pressed="true">Visit requests</button>
+    <button class="chip" data-tab="leads" aria-pressed="false">Owner leads</button>
+    <button class="chip" data-tab="listings" aria-pressed="false">Listings</button>
+    <button class="chip" data-tab="alerts" aria-pressed="false">Home alerts</button>
+    <button class="chip" data-tab="services" aria-pressed="false">Paperwork</button>
+    <button class="chip" data-tab="refer" aria-pressed="false">Referrals</button>
+    <button class="chip" data-tab="settings" aria-pressed="false">Site settings</button>
+  </div>
+  <div id="tab-visits">
+    <div class="filters" style="justify-content:flex-start" role="group" aria-label="Visit status">
+      <button class="chip" data-vs="open" aria-pressed="true">Open</button>
+      <button class="chip" data-vs="pending" aria-pressed="false">Pending</button>
+      <button class="chip" data-vs="confirmed" aria-pressed="false">Confirmed</button>
+      <button class="chip" data-vs="done" aria-pressed="false">Done</button>
+      <button class="chip" data-vs="cancelled" aria-pressed="false">Cancelled</button>
+      <button class="chip" data-vs="all" aria-pressed="false">All</button>
+    </div>
+    <div class="vlist" id="bookList"></div>
+  </div>
+  <div id="tab-leads" class="hide"><div class="vlist" id="leadList"></div></div>
+  <div id="tab-listings" class="hide">
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px">
+      <button class="btn" id="addProp" type="button">+ Add property</button>
+      <input id="aq" type="search" placeholder="Search your listings" style="max-width:320px" aria-label="Search your listings">
+    </div>
+    <div class="vlist" id="adminList"></div>
+  </div>
+  <div id="tab-alerts" class="hide"><p class="sub" style="margin:0 0 14px">Tenants who asked to be told about new homes. Matches update as you add listings.</p><div class="vlist" id="alertList"></div></div>
+  <div id="tab-services" class="hide"><div class="vlist" id="svcAdmin"></div></div>
+  <div id="tab-refer" class="hide"><p class="sub" style="margin:0 0 14px">People who took a referral code, and the visits, listings and paperwork requests that used it. Pay the reward once the friend moves in or signs.</p><div class="vlist" id="refAdmin"></div></div>
+  <div id="tab-settings" class="hide">
+    <form class="setf" id="setForm">
+      <div style="display:grid;gap:8px"><b style="font-size:14px;font-weight:500">Hero photo</b><small style="color:var(--mute)">A wide exterior photo of a premium home at dusk looks best. It also appears in "The easiest method" section.</small>
+        <div class="heroprev" id="heroPrev"></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><label class="btn ghost sm" style="cursor:pointer">Upload hero photo<input type="file" id="heroFile" accept="image/jpeg,image/png,image/webp" hidden></label><label class="btn ghost sm" style="cursor:pointer">Upload section photo<input type="file" id="howFile" accept="image/jpeg,image/png,image/webp" hidden></label></div>
+      </div>
+      <label class="f">WhatsApp number for enquiries<small>With country code, e.g. 919876543210. Visitors who can't save a request here send it to this number.</small><input id="sWa" inputmode="tel" autocomplete="off"></label>
+      <label class="f">Phone shown on the site<input id="sPh" inputmode="tel"></label>
+      <label class="f">Email shown on the site<input id="sEm" type="email"></label>
+      <label class="f">Office address<input id="sAd"></label>
+      <label class="f">Paperwork prices (₹) <small>Agreement drafting · Registration help · Police verification. Leave empty to show "Price on request".</small><span style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px"><input id="sP1" inputmode="numeric" placeholder="Drafting"><input id="sP2" inputmode="numeric" placeholder="Registration"><input id="sP3" inputmode="numeric" placeholder="Verification"></span></label>
+      <label class="f">Referral reward (₹ to the person who refers)<small>Leave empty to use ₹2,000.</small><input id="sRr" inputmode="numeric"></label>
+      <label class="f">Friend's discount (% off brokerage)<small>Leave empty to use 80%.</small><input id="sRd" inputmode="numeric" maxlength="3"></label>
+      <label class="f">Website link for sharing<small>Your public site address, added to referral messages, e.g. https://hbrental.in</small><input id="sUrl" inputmode="url"></label>
+      <label class="f">GujRERA agent registration number<small>Shown in the trust strip. Leave empty until you have it.</small><input id="sRera"></label>
+      <label class="f">In business since (year)<input id="sSince" inputmode="numeric" maxlength="4"></label>
+      <label class="f">Brokerage charged to tenants (months of rent)<small>Shown in each listing's move-in cost. Enter 0 for zero brokerage; leave empty to hide the line.</small><input id="sBr" type="number" min="0" max="3" step="0.5" inputmode="decimal"></label>
+      <div><button class="btn" type="submit">Save settings</button></div>
+    </form>
+  </div>
+</section>
 
 <style>
 footer{border-top:1px solid var(--line);padding-block:40px;color:var(--mute);font-size:14px}
@@ -303,6 +642,7 @@ footer a{color:var(--gold)}
   <a class="flogo" href="#" aria-label="HB Rental home"><svg aria-hidden="true"><use href="#logo-full"/></svg></a>
   <div id="foot">Homes for rent and sale</div>
 </div></footer>
+<a class="rfab" href="#refer" id="rfab"><svg class="i"><use href="#i-gift"/></svg><span id="rfabT">Refer &amp; earn</span></a>
 <a class="fab hide" id="fab" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="i"><use href="#i-wa"/></svg></a>
 
 <style>
@@ -326,6 +666,8 @@ footer a{color:var(--gold)}
 .spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
 .spec div{background:var(--soft);border-radius:14px;padding:12px}.spec span{display:block;font-size:12px;color:var(--mute)}.spec b{font-size:15px;font-weight:500}
 .ams{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0;list-style:none}.ams li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px}
+.avail{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:#1d6b3a;background:#eef7f0;border-radius:14px;padding:10px 12px;margin:14px 0 0}.avail .i{stroke:#1d6b3a;flex:none;margin-top:2px}.avail b{font-weight:600}
+.mi{border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:12px;font-size:14px}.mi h4{margin:0 0 8px;font-size:15px;font-weight:600}.mi div{display:flex;justify-content:space-between;gap:10px;padding:3px 0;color:var(--mute)}.mi div b{color:var(--ink);font-weight:500}.mi .tot{border-top:1px solid var(--line);margin-top:6px;padding-top:8px;color:var(--ink)}.mi .tot b{font-weight:600;font-size:16px}.mi p{margin:6px 0 0;color:var(--mute);font-size:12px}
 .desc{white-space:pre-line;margin:14px 0 0;color:var(--mute)}
 .book{background:var(--soft);padding:28px 24px}
 .book h3{font-size:26px;margin-bottom:4px}
@@ -365,12 +707,818 @@ footer a{color:var(--gold)}
 .efoot .err{margin-inline-end:auto}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#111;color:#fff;padding:12px 20px;border-radius:999px;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:90vw}
 </style>
+<div class="ov hide" id="editor" role="dialog" aria-modal="true" aria-label="Edit property"><div class="sheet" style="max-width:900px"><button class="x" type="button" data-close="editor" aria-label="Close">×</button><form class="ed" id="edForm"></form></div></div>
 <div class="ov hide" id="owner" role="dialog" aria-modal="true" aria-label="List your property"><div class="sheet" style="max-width:560px"><button class="x" type="button" data-close="owner" aria-label="Close">×</button><div class="ed" id="ownerBody"></div></div></div>
+<style>
+.fav{position:absolute;right:22px;top:22px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12);transition:transform .2s}
+.fav svg{width:20px;height:20px;stroke:#111;stroke-width:1.8;fill:none}.fav[aria-pressed=true] svg{fill:#e0443e;stroke:#e0443e}.fav:active{transform:scale(.9)}
+.dist{margin:2px 0 0;font-size:13px;color:var(--acc);font-weight:500}
+.cbar{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:35;display:flex;gap:10px;align-items:center;background:#111;color:#fff;border-radius:999px;padding:8px 8px 8px 18px;box-shadow:0 12px 30px rgba(0,0,0,.3);font-size:14px}
+.cbar .btn{min-height:38px;background:var(--acc);color:#fff}
+.gd{padding:30px}.gd h2{font-size:34px}.gd .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}
+.gd .kv div{background:var(--soft);border-radius:16px;padding:14px}.gd .kv b{display:block;font-size:22px;font-weight:600}.gd .kv span{font-size:13px;color:var(--mute)}
+.gd h4{margin:18px 0 6px;font-size:15px;font-weight:600}.gd ul{margin:0;padding-left:18px;color:var(--mute)}.gd .tags{display:flex;gap:6px;flex-wrap:wrap}.gd .tags span{background:var(--acc-soft);color:var(--acc);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:500}
+.gd .acts{justify-content:flex-start;margin-top:22px}
+.cmpw{padding:28px}.cmpw h2{font-size:30px;margin-bottom:14px}
+.cmp{display:grid;gap:0;overflow-x:auto}
+.cmp table{border-collapse:collapse;min-width:560px;width:100%;font-size:14px}
+.cmp th,.cmp td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+.cmp th{color:var(--mute);font-weight:500;width:150px}
+.cmp td img,.cmp td .noimg{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.cmp td b{font-weight:600}.cmp .best{color:var(--acc);font-weight:600}
+.vbadge{display:inline-flex;gap:4px;align-items:center}
+</style>
+<style>
+.rp{padding:28px}.rp h2{font-size:28px;margin:4px 0}.rp .sub2{color:var(--mute);margin:0 0 16px}
+.rp .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}
+.rp .kv div{background:var(--soft);border-radius:16px;padding:14px}.rp .kv b{display:block;font-size:26px;font-weight:600}.rp .kv span{font-size:13px;color:var(--mute)}
+.rp .kv div.hl{background:var(--acc);color:light-dark(#fff,#06261b)}.rp .kv div.hl span{color:inherit;opacity:.85}
+.rp h4{margin:16px 0 6px;font-size:15px;font-weight:600}.rp ul{margin:0;padding-left:18px;color:var(--mute)}
+.rp .own{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;align-items:end;margin-top:16px;padding:14px;border-radius:16px;border:1px dashed var(--line)}
+@media(max-width:640px){.rp .own{grid-template-columns:1fr}}
+</style>
+<div class="ov hide" id="report" role="dialog" aria-modal="true" aria-label="Owner report"><div class="sheet" style="max-width:760px"><button class="x" type="button" data-close="report" aria-label="Close">×</button><div class="rp" id="reportBody"></div></div></div>
+<div class="ov hide" id="guide" role="dialog" aria-modal="true" aria-label="Area guide"><div class="sheet" style="max-width:760px"><button class="x" type="button" data-close="guide" aria-label="Close">×</button><div class="gd" id="guideBody"></div></div></div>
+<div class="ov hide" id="compare" role="dialog" aria-modal="true" aria-label="Compare homes"><div class="sheet" style="max-width:1080px"><button class="x" type="button" data-close="compare" aria-label="Close">×</button><div class="cmpw" id="cmpBody"></div></div></div>
+<div class="cbar hide" id="cbar"><span id="cbarTxt"></span><button class="btn sm" type="button" id="cbarGo" data-i18n="compare">Compare</button></div>
 <div class="toast hide" id="toast" role="status"></div>
-<form name="visit" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="property"><input name="locality"><input name="date"><input name="slot"><input name="name"><input name="phone"><textarea name="note"></textarea></form>
-<form name="owner-lead" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="name"><input name="phone"><input name="purpose"><input name="type"><input name="locality"><input name="city"><input name="expected_price"></form>
+<form name="visit" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="id"><input name="propertyId"><input name="propertyTitle"><input name="locality"><input name="date"><input name="slot"><input name="name"><input name="phone"><input name="note"><input name="ref"><input name="status"><input name="createdAt"></form>
+<form name="owner-lead" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="id"><input name="name"><input name="phone"><input name="kind"><input name="type"><input name="locality"><input name="city"><input name="price"><input name="bhk"><input name="area"><input name="furnishing"><input name="estLow"><input name="estHigh"><input name="source"><input name="ref"><input name="status"><input name="createdAt"></form>
+<form name="alert" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="id"><input name="kind"><input name="bhk"><input name="max"><input name="areas"><input name="name"><input name="phone"><input name="status"><input name="createdAt"></form>
+<form name="paperwork" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="id"><input name="role"><input name="services"><input name="area"><input name="moveIn"><input name="name"><input name="phone"><input name="ref"><input name="status"><input name="createdAt"></form>
+<form name="referral" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="id"><input name="code"><input name="name"><input name="phone"><input name="status"><input name="createdAt"></form>
 
 
-<script src="app.js"></script>
+<script>
+/* Netlify adapter: listings/settings from /content (edited at /admin), requests to Netlify Forms */
+(function(){
+  const slug=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const FORM={bookings:'visit',leads:'owner-lead',alerts:'alert',services:'paperwork',referrals:'referral'};
+  const store={get(k){try{return JSON.parse(localStorage.getItem('hb_'+k)||'null')}catch(e){return null}},set(k,v){try{localStorage.setItem('hb_'+k,JSON.stringify(v))}catch(e){}}};
+  const json=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
+  const toMs=v=>{if(!v)return 0;if(typeof v==='number')return v;const t=Date.parse(v);return isNaN(t)?0:t};
+  async function props(){const a=await json('/content/listings.json');const list=Array.isArray(a)?a:(a.properties||[]);const used={};
+    return list.map((p,i)=>{let id=slug(p.id||(p.title+'-'+(p.locality||'')))||('home-'+i);while(used[id])id+='-'+i;used[id]=1;
+      const photos=(p.photos||[]).map(x=>typeof x==='string'?{url:x}:x).filter(x=>x&&x.url);
+      return{id,data:{...p,photos,video:p.video?{url:p.video}:null,price:+p.price||0,bhk:+p.bhk||0,baths:+p.baths||0,area:+p.area||0,deposit:+p.deposit||0,status:p.status||'active',createdAt:1e12-i,verifiedAt:toMs(p.verified)}}})}
+  async function settings(){const s=await json('/content/settings.json').catch(()=>({}));return{...s,heroUrl:s.hero_image||'',howUrl:s.section_image||'',brokerage:s.brokerage===undefined||s.brokerage===null?'':s.brokerage,svcPrices:[s.price_drafting||'',s.price_registration||'',s.price_verification||''],refReward:s.ref_reward||'',refDisc:s.ref_discount||'',siteUrl:s.site_url||''}}
+  const snap=docs=>({docs:docs.map(d=>({id:d.id,exists:true,data:()=>d.data,metadata:{fromCache:false}})),size:docs.length,empty:!docs.length,metadata:{fromCache:false},docChanges:()=>[]});
+  const flat=o=>{const r={};for(const[k,v]of Object.entries(o||{}))r[k]=Array.isArray(v)?v.join(', '):v==null?'':String(v);return r};
+  const db={
+    collection(path){return{onSnapshot(cb,err){(path==='properties'?props().then(d=>cb(snap(d))):Promise.resolve(cb(snap([])))).catch(e=>err&&err({code:'unavailable',message:String(e)}));return()=>{}}}},
+    doc(path){const[col,id]=path.split('/');return{
+      async get(){if(col==='settings'){return{exists:true,data:()=>({})}}const v=store.get(path);return{exists:!!v,data:()=>v||undefined,metadata:{fromCache:false}}},
+      async set(data){const list=data.visits||data.items||[];const item=list[list.length-1];const form=FORM[col];
+        if(form&&item){const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({'form-name':form,...flat(item)}).toString()}).catch(()=>null);if(!r||!r.ok)throw{code:'unavailable',message:'form'}}
+        store.set(path,data)},
+      async update(){throw{code:'invalid_argument'}},async delete(){},
+      onSnapshot(cb){if(col==='settings')settings().then(s=>cb({exists:true,data:()=>s,metadata:{fromCache:false}}));else{const v=store.get(path);cb({exists:!!v,data:()=>v||undefined,metadata:{fromCache:false}})}return()=>{}}}}
+  };
+  const user={id:async()=>{let v=store.get('vid');if(!v){v='v'+Math.random().toString(36).slice(2,10);store.set('vid',v)}return v},canEdit:async()=>false,isOwner:async()=>false,can:async()=>true};
+  window.claude={use:async n=>n==='db'?db:n==='user'?user:null};
+})();
+if(window.netlifyIdentity){window.netlifyIdentity.on('init',u=>{if(!u)window.netlifyIdentity.on('login',()=>{document.location.href='/admin/'})})}
+</script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ic=n=>`<svg class="i"><use href="#i-${n}"/></svg>`;
+const AMEN=['Lift','Parking','Power backup','Security','Gym','Swimming pool','Club house','Gated society','Wi-Fi','Air conditioning','Modular kitchen','Balcony','Sea view','Pet friendly','Water 24x7'];
+const TYPES=['Flat','House'];
+const typeOf=p=>['House','Independent house','Villa'].includes(p.type)?'House':'Flat';
+const FURN=['Fully furnished','Semi-furnished','Unfurnished'];
+const TEN=['Anyone','Family','Bachelors','Company lease'];
+const WHO=['Family','Bachelors','Students','Pets'],WATER=['','AMC supply','Borewell','AMC + borewell','Tanker'],POWER=['','Full backup','Lifts and common areas','No backup'],PARK=['','Covered car parking','Open car parking','Two-wheeler only','No parking'];
+const whoOf=p=>Array.isArray(p.who)?p.who:p.tenants==='Family'?['Family']:p.tenants==='Bachelors'?['Bachelors']:p.tenants==='Company lease'?[]:['Family','Bachelors'];
+const tenOf=w=>w.includes('Family')&&w.includes('Bachelors')?'Anyone':w.includes('Family')?'Family':w.includes('Bachelors')?'Bachelors':'Company lease';
+function assureHtml(p){
+  if(p.kind==='sale')return'';const w=whoOf(p);
+  const who=`<div class="who">${WHO.map(a=>`<span class="${w.includes(a)?'yes':'no'}">${ic(w.includes(a)?'check':'x')}${a}</span>`).join('')}</div>${p.socOk?`<span class="socok">${ic('shield')}Society rules checked by HB Rental</span>`:''}`;
+  const rows=[['Water',[p.water,p.waterHrs].filter(Boolean).join(' · ')],['Power backup',p.power],['Parking',p.parking]].filter(r=>r[1]);
+  const rc=rows.length||p.issues?`<div class="rc"><h4>${ic('shield')}Reality check</h4>${rows.map(([k,v])=>`<div><span>${k}</span><b>${esc(v)}</b></div>`).join('')}${p.issues?`<div class="iss"><span>Known issues</span><b>${esc(p.issues)}</b></div>`:''}<div><span>Last checked in person</span><b>${esc(agoTxt(vAt(p)))}</b></div></div>`:'';
+  return `<b style="font-weight:500;display:block;margin-top:18px">Who can rent</b>${who}${rc}`;
+}
+const SLOTS=[['10–12 AM',12],['12–2 PM',14],['2–4 PM',16],['4–6 PM',18],['6–8 PM',20]];
+const BUDGET={rent:[['0-15000','Under ₹15k'],['15000-30000','₹15k–30k'],['30000-60000','₹30k–60k'],['60000-150000','₹60k–1.5 L'],['150000-1e12','₹1.5 L+']],sale:[['0-5000000','Under ₹50 L'],['5000000-10000000','₹50 L–1 Cr'],['10000000-30000000','₹1–3 Cr'],['30000000-1e13','₹3 Cr+']]};
+const CAT={rent:'Flats & houses for rent',sale:'Flats & houses for sale'};
+const SUB={rent:'Flats and houses ready to move in.',sale:'Flats and houses to own, with clear pricing per sq ft.'};
+
+let db=null,user=null,assets=null,uid=null,isAdmin=false,canWrite=null;
+let props=[],settings={},myVisits=[],books=[],leads=[],alerts=[],svcs=[],owners={},loaded=false;
+const F={cat:'rent',q:'',bhk:'',furn:'',type:'',budget:'',sort:'new',maxRent:0,office:''};
+let vsFilter='open';
+
+const trim0=s=>s.replace(/\.?0+$/,'');
+const inr=n=>{n=+n||0;if(n>=1e7)return'₹'+trim0((n/1e7).toFixed(2))+' Cr';if(n>=1e5)return'₹'+trim0((n/1e5).toFixed(2))+' L';return'₹'+n.toLocaleString('en-IN')};
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const fdate=s=>{const[y,m,d]=String(s).split('-').map(Number);if(!y)return'';return new Date(y,m-1,d).toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'})};
+const bhkLabel=p=>+p.bhk===0?'1 RK':(p.bhk||'?')+' BHK';
+const priceHtml=p=>p.kind==='sale'?esc(inr(p.price)):esc(inr(p.price))+'<small> /month</small>';
+const psf=p=>p.kind==='sale'&&+p.area>0?'₹'+Math.round(p.price/p.area).toLocaleString('en-IN')+'/sq ft':'';
+const digits=s=>String(s||'').replace(/\D/g,'');
+const waNum=s=>{let d=digits(s);if(d.length===10)d='91'+d;return d};
+const rid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+const safeUrl=u=>{if(typeof u!=='string')return'';u=u.trim();if(u.startsWith('https://')||u.startsWith('/images/'))return u;if(u.startsWith('images/'))return'/'+u;return''};
+const cap=s=>String(s||'').charAt(0).toUpperCase()+String(s||'').slice(1);
+const STALE=14*864e5;
+const vAt=p=>+p.verifiedAt||+p.updatedAt||+p.createdAt||0;
+const isStale=p=>p.status!=='hidden'&&p.status!=='rented'&&Date.now()-vAt(p)>STALE;
+const agoTxt=t=>{const d=Math.floor((new Date().setHours(0,0,0,0)-new Date(t).setHours(0,0,0,0))/864e5);return d<=0?'today':d===1?'yesterday':d+' days ago'};
+const live=()=>props.filter(p=>p.status!=='hidden'&&!(isStale(p)&&!isAdmin));
+const RATES=[['Bodakdev',27],['Prahlad Nagar',25],['Makarba',25],['Satellite',24],['Shela',23],['Jodhpur',23],['South Bopal',22],['Bopal',22],['Shilaj',21]];
+const CITY=22;
+const inCat=p=>(p.kind||'rent')===F.cat;
+const bKind=()=>F.cat==='sale'?'sale':'rent';
+const noimg=(t='Photos coming soon')=>`<div class="noimg"><svg viewBox="0 0 24 24"><use href="#i-home"/></svg><span>${t}</span></div>`;
+function cover(p,i=0){const ph=(p.photos||[])[i];const u=ph&&safeUrl(ph.url);return u?`<img src="${esc(u)}" alt="${esc(p.title)} photo ${i+1}" loading="lazy">`:noimg()}
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.remove('hide');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.add('hide'),3200)}
+
+/* ---------- cards ---------- */
+function card(p){
+  const n=(p.photos||[]).length,ps=psf(p),addr=[p.locality,p.city].filter(Boolean).join(', ');
+  const f=[];f.push(`<span class="f" title="Bedrooms">${ic('bed')}${+p.bhk===0?'1RK':esc(p.bhk)}</span>`);if(+p.baths)f.push(`<span class="f" title="Bathrooms">${ic('bath')}${esc(p.baths)}</span>`);if(+p.area)f.push(`<span class="f" title="Area">${ic('area')}${esc((+p.area).toLocaleString('en-IN'))}</span>`);
+  const dk=distTo(p);
+  return `<article class="card"><button class="fav" type="button" data-fav="${esc(p.id)}" aria-pressed="${saved.includes(p.id)}" aria-label="Save ${esc(p.title)}"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-8.7C1.3 8.2 3.2 5 6.4 5c2 0 3.3 1.1 4.1 2.3h3C14.3 6.1 15.6 5 17.6 5c3.2 0 5.1 3.2 3.6 6.3C19 15.6 12 20 12 20z"/></svg></button><button class="ph" type="button" data-open="${esc(p.id)}" aria-label="View ${esc(p.title)}">${cover(p)}
+  <span class="badges">${p.status==='rented'?`<span class="badge d">${p.kind==='sale'?'Sold':'Rented out'}</span>`:''}${p.sample?'<span class="badge g">Sample</span>':''}${p.status!=='rented'?(isStale(p)?'<span class="badge d">Needs availability check</span>':`<span class="badge v"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg>Checked ${agoTxt(vAt(p))}</span>`):''}<span class="badge">${esc(typeOf(p))} · ${p.kind==='sale'?'For sale':'For rent'}</span></span>
+  ${n>1||p.video?`<span class="badge d pc">${p.video?'▶ Video tour · ':''}${n} photo${n===1?'':'s'}</span>`:''}</button>
+  <div class="cb"><div class="meta"><span class="addr">${esc(addr)}</span>${f.join('')}</div><h3>${esc(p.title)}</h3>${dk!=null?`<p class="dist">≈ ${dk} km to ${esc(OFFICE[F.office][0])}</p>`:''}
+  <div class="crow"><div><div class="price">${priceHtml(p).replace('/month',t('month'))}</div>${ps?`<span class="psf">${esc(ps)}</span>`:''}</div><button class="go" type="button" data-open="${esc(p.id)}" aria-label="Open ${esc(p.title)}">${ic('arrow')}</button></div></div></article>`;
+}
+function renderMost(){
+  const a=live().filter(p=>p.status!=='rented').sort((x,y)=>(!!y.featured-!!x.featured)||((y.photos||[]).length>0)-((x.photos||[]).length>0)||(y.createdAt||0)-(x.createdAt||0)).slice(0,9);
+  $('#most').classList.toggle('hide',loaded&&!a.length);
+  $('#track').innerHTML=a.map(card).join('');
+  dots();
+}
+function dots(){const tr=$('#track');const per=Math.max(1,Math.round(tr.clientWidth/((tr.firstElementChild?.offsetWidth||1)+26)));const n=Math.max(1,Math.ceil(tr.children.length/per));const i=Math.min(n-1,Math.round(tr.scrollLeft/Math.max(1,tr.scrollWidth-tr.clientWidth)*(n-1))||0);$('#cdots').innerHTML=Array.from({length:n},(_,k)=>`<i class="${k===i?'on':''}"></i>`).join('');$('#cnav').classList.toggle('hide',n<2)}
+function renderLocs(){
+  const m={};live().forEach(p=>{const l=(p.locality||'').trim();if(!l)return;(m[l]=m[l]||{n:0,city:p.city,img:''}).n++;const u=(p.photos||[])[0];if(!m[l].img&&u&&safeUrl(u.url))m[l].img=safeUrl(u.url)});
+  const a=Object.entries(m).sort((x,y)=>y[1].n-x[1].n).slice(0,8);
+  $('#localities').classList.toggle('hide',!a.length);
+  $('#lgrid').innerHTML=a.map(([l,v])=>`<button class="loc" type="button" data-guide="${esc(l)}">${v.img?`<img src="${esc(v.img)}" alt="" loading="lazy">`:noimg('')}<span><b>${esc(l)}</b><small>${esc(v.city||'')} · ${v.n} home${v.n>1?'s':''}</small></span></button>`).join('');
+}
+function visible(){
+  let a=live().filter(inCat);
+  if(F.q){const q=F.q.toLowerCase();a=a.filter(p=>[p.title,p.locality,p.city,p.address,p.type].join(' ').toLowerCase().includes(q))}
+  if(F.bhk){const b=+F.bhk;a=a.filter(p=>b===1?(+p.bhk<=1):b===4?(+p.bhk>=4):+p.bhk===b)}
+  if(F.furn)a=a.filter(p=>p.furnishing===F.furn);
+  if(F.type)a=a.filter(p=>typeOf(p)===F.type);
+  if(F.budget){const[lo,hi]=F.budget.split('-').map(Number);a=a.filter(p=>+p.price>=lo&&+p.price<hi)}
+  if(F.maxRent&&F.cat==='rent')a=a.filter(p=>+p.price<=F.maxRent);
+  if(F.office){a.sort((x,y)=>(distTo(x)??999)-(distTo(y)??999));return a}
+  a.sort(F.sort==='lo'?(x,y)=>x.price-y.price:F.sort==='hi'?(x,y)=>y.price-x.price:(x,y)=>(y.createdAt||0)-(x.createdAt||0));
+  return a;
+}
+function fillBudget(sel){const cur=F.budget,b=BUDGET[bKind()];sel.innerHTML=`<option value="">${sel.id==='budgetTop'?'Any':'Any budget'}</option>`+b.map(([v,l])=>`<option value="${v}">${l}</option>`).join('');sel.value=b.some(x=>x[0]===cur)?cur:''}
+function renderGrid(){
+  $('#listTitle').textContent=t('cat_'+F.cat)||CAT[F.cat];
+  fillBudget($('#fBudget'));fillBudget($('#budgetTop'));F.budget=$('#fBudget').value;
+  $$('[data-cat]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===F.cat));
+  const L=live();countTo($('#stCount'),L.length);countTo($('#stLoc'),new Set(L.map(p=>(p.locality||'').trim().toLowerCase()).filter(Boolean)).size);
+  if(!loaded){$('#grid').innerHTML='';return}
+  const a=visible();
+  $('#listSub').textContent=(F.maxRent&&F.cat==='rent'?`Within your budget of ${inr(F.maxRent)}/month. `:'')+(a.length?`${SUB[F.cat]} ${a.length} available.`:SUB[F.cat]);
+  $('#grid').innerHTML=a.length?a.map(card).join(''):`<div class="empty"><b>${props.length?'No homes match these filters':'New homes are on the way'}</b>${props.length?'Try another category, clear a filter or search another locality.':'Check back soon, or message us and we\'ll help you find one.'}</div>`;
+}
+
+/* ---------- move-in cost ---------- */
+function moveIn(p){
+  const r=+p.price||0,dep=+p.deposit||0,b=settings.brokerage;const rows=[['First month\'s rent',r],['Security deposit (refundable)',dep]];
+  if(b!==''&&b!=null&&!isNaN(+b))rows.push([+b===0?'Brokerage':'Brokerage ('+b+' month'+(+b===1?'':'s')+')',Math.round(r*+b)]);
+  const tot=rows.reduce((s,x)=>s+x[1],0);
+  return `<div class="mi"><h4>Move-in cost</h4>${rows.map(([k,v])=>`<div><span>${esc(k)}</span><b>${v===0&&/Brokerage/.test(k)?'Zero':esc(inr(v))}</b></div>`).join('')}<div class="tot"><span>Total to move in</span><b>${esc(inr(tot))}</b></div><p>Rent agreement and registration charges are extra, at actual cost.</p></div>`;
+}
+/* ---------- detail + booking ---------- */
+let cur=null,sel={date:'',slot:''};
+function slotPast(date,end){const n=new Date();return date===ymd(n)&&n.getHours()>=end-1}
+function openDetail(id){
+  const p=props.find(x=>x.id===id);if(!p)return;cur=p;sel={date:'',slot:''};
+  const ph=(p.photos||[]).filter(x=>safeUrl(x.url));
+  const vu=p.video&&safeUrl(p.video.url);
+  const slides=(vu?`<video src="${esc(vu)}" controls playsinline preload="metadata"${ph[0]?` poster="${esc(safeUrl(ph[0].url))}"`:''}></video>`:'')+(ph.length?ph.map((x,i)=>`<img src="${esc(safeUrl(x.url))}" alt="${esc(p.title)} photo ${i+1}">`).join(''):(vu?'':noimg()));
+  const days=[];const t=new Date();for(let i=0;i<14;i++)days.push(new Date(t.getFullYear(),t.getMonth(),t.getDate()+i));
+  const todayFull=SLOTS.every(s=>slotPast(ymd(t),s[1]));
+  const spec=[['Type',typeOf(p)],['Configuration',bhkLabel(p)],[p.kind==='sale'?'Price':'Rent',p.kind==='sale'?inr(p.price):inr(p.price)+'/mo'],[p.kind==='sale'?'Maintenance':'Deposit',p.deposit?inr(p.deposit)+(p.kind==='sale'?'/mo':''):'—'],['Size',p.area?(+p.area).toLocaleString('en-IN')+' sq ft':'—'],['Bathrooms',p.baths||'—'],['Furnishing',p.furnishing||'—'],['Floor',p.floor||'—'],['Available',p.available?fdate(p.available):'Now']].filter(x=>x[0]!=='Floor'||p.floor);
+  const closed=p.status==='rented',ps=psf(p);
+  $('#detailBody').innerHTML=`<button class="x" type="button" data-close="detail" aria-label="Close">×</button>
+  <div class="dgrid"><div>
+    <div class="gal"><div class="gtrack" id="gtrack" tabindex="0">${slides}</div>
+    ${ph.length>1?`<button class="gnav p" type="button" data-g="-1" aria-label="Previous photo">${ic('left')}</button><button class="gnav n" type="button" data-g="1" aria-label="Next photo">${ic('right')}</button>`:''}
+    ${ph.length?`<span class="badge gcount" id="gcount">1 / ${ph.length}</span>`:''}</div>
+    ${ph.length>1?`<div class="thumbs" id="thumbs">${ph.map((x,i)=>`<button type="button" data-t="${i}" aria-label="Photo ${i+1}" aria-current="${i===0}"><img src="${esc(safeUrl(x.url))}" alt=""></button>`).join('')}</div>`:''}
+    <div class="dinfo"><div class="meta">${ic('pin')}<span class="addr">${esc([p.address,p.locality,p.city].filter(Boolean).join(', '))}</span></div><h2>${esc(p.title)}</h2><div class="price">${priceHtml(p)}</div>${ps?`<span class="psf">${esc(ps)}</span>`:''}
+      ${closed?'':`<p class="avail">${ic('check')}<span>Availability confirmed by HB Rental <b>${esc(agoTxt(vAt(p)))}</b>. Homes not re-confirmed within 14 days are taken off the site automatically.</span></p>`}
+      ${p.kind!=='sale'&&!closed?moveIn(p):''}
+      <div class="spec">${spec.map(([k,v])=>`<div><span>${k}</span><b>${esc(v)}</b></div>`).join('')}</div>
+      ${assureHtml(p)}
+      ${(p.amenities||[]).length?`<b style="font-weight:500">Amenities</b><ul class="ams">${p.amenities.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`:''}
+      ${p.desc?`<p class="desc">${esc(p.desc)}</p>`:''}
+      <div class="share"><button class="btn ghost sm" type="button" id="copyLink">Copy link</button>${waNum(settings.whatsapp).length>=11?`<a class="btn ghost sm" target="_blank" rel="noopener" href="https://wa.me/${waNum(settings.whatsapp)}?text=${encodeURIComponent('Hi HB Rental, I have a question about "'+p.title+'" ('+[p.locality,p.city].filter(Boolean).join(', ')+').')}">${ic('wa')}Ask on WhatsApp</a>`:''}</div>
+    </div></div>
+  <div class="book" id="bookPane">${closed?`<h3>${p.kind==='sale'?'This home is sold':'This home is rented out'}</h3><p style="color:var(--mute)">Browse other homes nearby, or contact us and we'll suggest similar ones.</p><button class="btn" type="button" data-close="detail">See other homes</button>`:`
+    <h3>Book a visit</h3><p style="margin:0 0 6px;color:var(--mute);font-size:14px">Free, no obligation. We'll confirm by call or WhatsApp.</p>
+    <span class="blabel">Date</span>
+    <div class="days" role="group" aria-label="Date">${days.map((d,i)=>`<button type="button" class="day" data-day="${ymd(d)}" aria-pressed="false"${i===0&&todayFull?' disabled':''}><span>${i===0?'Today':d.toLocaleDateString('en-IN',{weekday:'short'})}</span><b>${d.getDate()}</b><span>${d.toLocaleDateString('en-IN',{month:'short'})}</span></button>`).join('')}</div>
+    <span class="blabel">Time</span>
+    <div class="slots" role="group" aria-label="Time">${SLOTS.map(([s])=>`<button type="button" class="chip" data-slot="${s}" aria-pressed="false">${s}</button>`).join('')}</div>
+    <form class="bf" id="bookForm" novalidate>
+      <label class="f">Your name<input id="bName" autocomplete="name" required></label>
+      <label class="f">Mobile number<input id="bPhone" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile" required></label>
+      <label class="f">Anything we should know? <small>Optional</small><textarea id="bNote" rows="2" placeholder="e.g. moving in March, family of 3"></textarea></label>
+      <label class="f">Referral code <small>Optional, for a brokerage discount</small><input id="bRef" class="refin" autocapitalize="characters" placeholder="e.g. HBRAVI1234"></label>
+      <div class="err" id="bErr"></div>
+      <button class="btn" type="submit" id="bGo">${ic('cal')}Request visit</button>
+    </form>`}
+  </div></div>`;
+  $('#detail').classList.remove('hide');document.body.style.overflow='hidden';
+  const tr=$('#gtrack');tr.addEventListener('scroll',()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);const c=$('#gcount');if(c)c.textContent=(i+1)+' / '+ph.length;$$('#thumbs button').forEach((b,j)=>b.setAttribute('aria-current',j===i))},{passive:true});
+  tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(e.key==='ArrowRight'?1:-1)}});
+  $('#bookForm')?.addEventListener('submit',submitBooking);
+  $('#copyLink').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href.split('#')[0]+'#'+p.id);toast('Link copied')}catch(e){toast('Copy not allowed here')}});
+  if(location.hash!=='#'+p.id)history.replaceState(null,'','#'+p.id);
+}
+function refreshSlots(){$$('.slots .chip').forEach(b=>{const s=SLOTS.find(x=>x[0]===b.dataset.slot);const past=sel.date&&slotPast(sel.date,s[1]);b.disabled=!!past;if(past&&sel.slot===s[0]){sel.slot='';b.setAttribute('aria-pressed','false')}})}
+function go(d){const tr=$('#gtrack');if(!tr)return;const i=Math.round(tr.scrollLeft/tr.clientWidth)+d;const n=tr.children.length;tr.scrollTo({left:((i+n)%n)*tr.clientWidth,behavior:'smooth'})}
+function closeOv(id){$('#'+id).classList.add('hide');if(['detail','editor','owner','guide','compare','report'].every(x=>$('#'+x).classList.contains('hide')))document.body.style.overflow='';if(id==='detail'){cur=null;if(location.hash&&!['#admin','#my-visits','#how','#browse','#localities','#calc','#market','#alerts','#estimate','#trust','#paperwork'].includes(location.hash))history.replaceState(null,'',location.pathname+location.search)}}
+
+function waText(t){const n=waNum(settings.whatsapp);return n.length>=11?'https://wa.me/'+n+'?text='+encodeURIComponent(t):''}
+async function appendSelf(col,item){
+  if(!(db&&uid&&canWrite!==false))return false;
+  try{const ref=db.doc(col+'/'+uid);const s=await ref.get();const list=s.exists?[...((s.data()||{}).items||(s.data()||{}).visits||[])]:[];list.push(item);await ref.set(col==='bookings'?{visits:list,updatedAt:Date.now()}:{items:list,updatedAt:Date.now()});return true}
+  catch(x){if(x&&x.code==='invalid_argument')canWrite=false;return false}
+}
+function fallbackHtml(title,wa){const contact=[settings.phone&&`Call ${esc(settings.phone)}`,settings.email&&esc(settings.email)].filter(Boolean).join(' · ');return`<div class="msg"><h3>${title}</h3><p>Send this to our team${wa?' on WhatsApp':''}. Your details are already filled in.</p>${wa?`<a class="btn" href="${esc(wa)}" target="_blank" rel="noopener">${ic('wa')}Send on WhatsApp</a>`:''}${contact?`<p style="margin-top:12px">${contact}</p>`:''}${!wa&&!contact?'<p>Contact details aren\'t set up yet. Please try again later.</p>':''}</div>`}
+async function submitBooking(e){
+  e.preventDefault();const err=$('#bErr');err.textContent='';
+  const name=$('#bName').value.trim(),phone=digits($('#bPhone').value),note=$('#bNote').value.trim();
+  if(!sel.date){err.textContent='Pick a date for your visit.';return}
+  if(!sel.slot){err.textContent='Pick a time window.';return}
+  if(name.length<2){err.textContent='Enter your name.';return}
+  if(phone.length<10){err.textContent='Enter a valid 10-digit mobile number.';return}
+  const p=cur,v={id:rid(),propertyId:p.id,propertyTitle:p.title,locality:[p.locality,p.city].filter(Boolean).join(', '),date:sel.date,slot:sel.slot,name,phone,note,ref:normRef($('#bRef')?.value),status:'pending',createdAt:Date.now()};
+  const btn=$('#bGo');btn.disabled=true;btn.textContent='Sending…';
+  const saved=await appendSelf('bookings',v);
+  const wa=waText(`Hi HB Rental, I'd like to visit "${v.propertyTitle}" (${v.locality}).\nDate: ${fdate(v.date)}\nTime: ${v.slot}\nName: ${v.name}\nPhone: ${v.phone}${v.note?'\nNote: '+v.note:''}${v.ref?'\nReferral code: '+v.ref:''}`);
+  $('#bookPane').innerHTML=saved?`<div class="msg good"><h3>Visit requested</h3><p>${esc(fdate(v.date))}, ${esc(v.slot)}. Our team will call ${esc(v.phone)} to confirm.</p>${v.ref?`<p class="refok">Referral code ${esc(v.ref)} added: ${esc(refDiscTxt())} brokerage when you move in.</p>`:''}<p style="margin:8px 0 0"><a href="#paperwork" data-close="detail">Need the rent agreement done? We can handle it.</a></p>${wa?`<a class="btn ghost" href="${esc(wa)}" target="_blank" rel="noopener">${ic('wa')}Also message us</a>`:''}</div>`:fallbackHtml('One more step',wa);
+}
+
+/* ---------- owner lead ---------- */
+function openOwner(){
+  const o=TYPES.map(t=>`<option>${esc(t)}</option>`).join('');
+  $('#ownerBody').innerHTML=`<h2>List your property</h2><p style="color:var(--mute);margin:-8px 0 18px">Share a few details and we'll call you to photograph, price and list it.</p>
+  <form id="ownForm" class="bf" novalidate><div class="eg" style="grid-template-columns:1fr 1fr">
+  <label class="f">Your name<input id="oName" autocomplete="name"></label><label class="f">Mobile number<input id="oPhone" inputmode="tel" autocomplete="tel"></label>
+  <label class="f">I want to<select id="oKind"><option value="rent">Rent it out</option><option value="sale">Sell it</option></select></label><label class="f">Property type<select id="oType">${o}</select></label>
+  <label class="f">Locality<input id="oLoc" placeholder="e.g. Powai"></label><label class="f">City<input id="oCity" placeholder="e.g. Mumbai"></label>
+  <label class="f w3" style="grid-column:1/-1">Expected rent or price (₹) <small>Optional</small><input id="oPrice" inputmode="numeric"></label><label class="f" style="grid-column:1/-1">Referral code <small>Optional</small><input id="oRef" class="refin" autocapitalize="characters"></label></div>
+  <div class="err" id="oErr"></div><button class="btn" type="submit" id="oGo">Send details</button></form>`;
+  $('#ownForm').addEventListener('submit',submitOwner);fillRef();
+  $('#owner').classList.remove('hide');document.body.style.overflow='hidden';
+}
+async function submitOwner(e){
+  e.preventDefault();const err=$('#oErr');err.textContent='';
+  const L={id:rid(),name:$('#oName').value.trim(),phone:digits($('#oPhone').value),kind:$('#oKind').value,type:$('#oType').value,locality:$('#oLoc').value.trim(),city:$('#oCity').value.trim(),price:+digits($('#oPrice').value)||0,ref:normRef($('#oRef').value),status:'new',createdAt:Date.now()};
+  if(L.name.length<2){err.textContent='Enter your name.';return}
+  if(L.phone.length<10){err.textContent='Enter a valid 10-digit mobile number.';return}
+  if(!L.locality){err.textContent='Enter the locality.';return}
+  const b=$('#oGo');b.disabled=true;b.textContent='Sending…';
+  const saved=await appendSelf('leads',L);
+  const wa=waText(`Hi HB Rental, I'd like to ${L.kind==='sale'?'sell':'rent out'} my ${L.type} in ${[L.locality,L.city].filter(Boolean).join(', ')}.${L.price?'\nExpected: '+inr(L.price):''}\nName: ${L.name}\nPhone: ${L.phone}${L.ref?'\nReferral code: '+L.ref:''}`);
+  $('#ownerBody').innerHTML=saved?`<div class="msg good"><h3>Thank you, ${esc(L.name)}</h3><p>Our team will call ${esc(L.phone)} shortly to plan a photo shoot and pricing.</p><button class="btn" type="button" data-close="owner">Done</button></div>`:fallbackHtml('Almost there',wa);
+}
+
+/* ---------- my visits ---------- */
+function renderMine(){
+  const el=$('#myList');
+  if(!db||!uid){el.innerHTML='<div class="empty"><b>Sign in to see your visits</b>Visits you book while signed in show up here.</div>';return}
+  const a=[...myVisits].sort((x,y)=>(y.date+y.slot).localeCompare(x.date+x.slot));
+  el.innerHTML=a.length?a.map(v=>`<div class="vrow"><div><h3>${esc(v.propertyTitle)}</h3><p>${esc(fdate(v.date))} · ${esc(v.slot)} · ${esc(v.locality)}</p></div><span class="st ${esc(v.status)}">${esc(cap(v.status))}</span></div>`).join(''):'<div class="empty"><b>No visits yet</b>Open any home and pick a date and time to book one.</div>';
+}
+
+/* ---------- admin ---------- */
+function allVisits(){return books.flatMap(b=>(b.visits||[]).map(v=>({...v,_doc:b.id})))}
+function allLeads(){return leads.flatMap(b=>(b.items||[]).map(v=>({...v,_doc:b.id}))).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0))}
+function renderKpis(){
+  const v=allVisits(),today=ymd(new Date()),nl=allLeads().filter(x=>x.status==='new').length;
+  const k=[['Pending visits',v.filter(x=>x.status==='pending').length,true],['Visits today',v.filter(x=>x.date===today&&x.status!=='cancelled').length],['New owner leads',nl,true],['Need availability check',props.filter(isStale).length,true],['Open home alerts',allAlerts().filter(x=>x.status!=='closed').length,true],['Paperwork requests',allSvc().filter(x=>x.status==='new').length,true],['Referral rewards due',refRows().filter(r=>r.uses.length&&r.status!=='paid').length,true]];
+  $('#kpis').innerHTML=k.map(([l,n,h])=>`<div class="${h&&n?'hot':''}"><b>${n}</b><span>${l}</span></div>`).join('');
+}
+const waBtn=(ph,msg)=>{const n=waNum(ph);return n.length>=11?`<a class="btn ghost sm" href="https://wa.me/${n}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">${ic('wa')}WhatsApp</a>`:''};
+const when=t=>new Date(t||0).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'});
+function renderBooks(){
+  let v=allVisits();
+  if(vsFilter==='open')v=v.filter(x=>x.status==='pending'||x.status==='confirmed');else if(vsFilter!=='all')v=v.filter(x=>x.status===vsFilter);
+  v.sort((a,b)=>(a.date+a.slot).localeCompare(b.date+b.slot));
+  $('#bookList').innerHTML=v.length?v.map(x=>{const a=(st,l,c)=>`<button class="btn sm ${c}" data-vset="${st}" data-d="${esc(x._doc)}" data-v="${esc(x.id)}">${l}</button>`;
+    return `<div class="brow"><div><h3>${esc(x.name)} · ${esc(fdate(x.date))}, ${esc(x.slot)}</h3><p>${esc(x.propertyTitle)} · ${esc(x.locality)}</p><p>Mobile: <b>${esc(x.phone)}</b> · requested ${esc(when(x.createdAt))}</p>${x.note?`<p class="note">“${esc(x.note)}”</p>`:''}</div>
+    <div class="acts"><span class="st ${esc(x.status)}">${esc(cap(x.status))}</span>${waBtn(x.phone,`Hi ${x.name}, this is HB Rental about your visit to "${x.propertyTitle}" on ${fdate(x.date)}, ${x.slot}.`)}
+    ${x.status==='pending'?a('confirmed','Confirm',''):''}${x.status==='confirmed'?a('done','Mark done',''):''}${x.status==='pending'||x.status==='confirmed'?a('cancelled','Cancel','ghost'):''}</div></div>`}).join(''):`<div class="empty"><b>No ${vsFilter==='all'?'':vsFilter==='open'?'open ':esc(vsFilter)+' '}visit requests</b>New requests from the site appear here as they come in.</div>`;
+}
+function renderLeads(){
+  const v=allLeads();
+  $('#leadList').innerHTML=v.length?v.map(x=>{const a=(st,l,c)=>`<button class="btn sm ${c}" data-lset="${st}" data-d="${esc(x._doc)}" data-v="${esc(x.id)}">${l}</button>`;
+    return `<div class="brow"><div><h3>${esc(x.name)} · ${esc(x.kind==='sale'?'Sell':'Rent out')} ${esc(x.type)}</h3><p>${esc([x.locality,x.city].filter(Boolean).join(', '))}${x.price?' · expects '+esc(inr(x.price)):''}${x.estLow?' · our estimate '+esc(inr(x.estLow))+'–'+esc(inr(x.estHigh)):''}${x.source?' · via '+esc(x.source):''}</p><p>Mobile: <b>${esc(x.phone)}</b> · ${esc(when(x.createdAt))}</p></div>
+    <div class="acts"><span class="st ${esc(x.status)}">${esc(cap(x.status))}</span>${waBtn(x.phone,`Hi ${x.name}, this is HB Rental about listing your property in ${x.locality}.`)}${x.status==='new'?a('contacted','Mark contacted',''):''}${x.status==='contacted'?a('listed','Mark listed',''):''}${x.status!=='closed'&&x.status!=='listed'?a('closed','Close','ghost'):''}</div></div>`}).join(''):'<div class="empty"><b>No owner leads yet</b>Owners who use "List your property" appear here.</div>';
+}
+async function setItem(col,arr,key,docId,id,status){
+  const b=arr.find(x=>x.id===docId);if(!b)return;
+  const list=(b[key]||[]).map(v=>v.id===id?{...v,status,updatedAt:Date.now()}:v);
+  try{await db.doc(col+'/'+docId).set({...b.raw,[key]:list,updatedAt:Date.now()});toast('Marked '+status)}catch(x){toast('Could not update. Try again.')}
+}
+function renderAdminList(){
+  const q=($('#aq').value||'').toLowerCase();
+  const a=[...props].filter(p=>!q||[p.title,p.locality,p.city].join(' ').toLowerCase().includes(q)).sort((x,y)=>(y.createdAt||0)-(x.createdAt||0));
+  $('#adminList').innerHTML=a.length?a.map(p=>`<div class="arow"><div class="th">${cover(p)}</div><div><h3>${esc(p.title)}</h3><p>${priceHtml(p).replace(/<\/?small>/g,'')} · ${esc(bhkLabel(p))} · ${esc([p.locality,p.city].filter(Boolean).join(', '))}</p><p>${(p.photos||[]).length} photos · <span class="st ${p.status==='hidden'?'cancelled':p.status==='rented'?'done':'confirmed'}">${p.status==='hidden'?'Hidden':p.status==='rented'?(p.kind==='sale'?'Sold':'Rented'):'Live'}</span>${p.featured?' · <span class="st pending">Most viewed</span>':''}${p.sample?' · <span class="st">Sample</span>':''}</p></div>
+  <div class="acts">${p.status==='active'||!p.status?`<span class="st ${isStale(p)?'alert':''}">${isStale(p)?'Hidden: check needed':'Checked '+esc(agoTxt(vAt(p)))}</span><button class="btn ${isStale(p)?'':'ghost'} sm" data-verify="${esc(p.id)}">Still available</button>`:''}<button class="btn ghost sm" data-report="${esc(p.id)}">Owner report</button><button class="btn sm" data-edit="${esc(p.id)}">Edit</button><button class="btn ghost sm" data-view="${esc(p.id)}">Preview</button></div></div>`).join(''):'<div class="empty"><b>No listings yet</b>Add your first property with photos.</div>';
+}
+
+/* ---------- editor ---------- */
+let ed=null,edOrig=null,uploading=0;
+function openEditor(id){
+  const p=id?props.find(x=>x.id===id):null;
+  edOrig=p?(p.photos||[]).map(x=>x.id):[];
+  ed=p?JSON.parse(JSON.stringify(p)):{id:'',kind:'rent',type:'Flat',bhk:2,baths:2,furnishing:'Semi-furnished',tenants:'Anyone',amenities:[],photos:[],status:'active',city:''};
+  const o=(arr,v)=>arr.map(x=>`<option${x===v?' selected':''}>${esc(x)}</option>`).join('');
+  $('#edForm').innerHTML=`<h2>${p?'Edit property':'Add a property'}</h2>
+  <div class="eg">
+    <label class="f w3">Listing title<input name="title" required maxlength="90" value="${esc(ed.title)}" placeholder="e.g. Sea-facing 3 BHK, Bandra West"></label>
+    <label class="f">Listed for<select name="kind"><option value="rent"${ed.kind!=='sale'?' selected':''}>Rent</option><option value="sale"${ed.kind==='sale'?' selected':''}>Sale</option></select></label>
+    <label class="f">Property type<select name="type">${o(TYPES,typeOf(ed))}</select></label>
+    <label class="f">BHK<select name="bhk">${[[0,'1 RK'],[1,'1 BHK'],[2,'2 BHK'],[3,'3 BHK'],[4,'4 BHK'],[5,'5+ BHK']].map(([v,l])=>`<option value="${v}"${+ed.bhk===v?' selected':''}>${l}</option>`).join('')}</select></label>
+    <label class="f" id="lPrice">Rent per month (₹)<input name="price" inputmode="numeric" required value="${esc(ed.price??'')}"></label>
+    <label class="f" id="lDep">Deposit (₹)<input name="deposit" inputmode="numeric" value="${esc(ed.deposit??'')}"></label>
+    <label class="f">Bathrooms<select name="baths">${[1,2,3,4,5].map(v=>`<option${+ed.baths===v?' selected':''}>${v}</option>`).join('')}</select></label>
+    <label class="f">Area (sq ft)<input name="area" inputmode="numeric" value="${esc(ed.area??'')}"></label>
+    <label class="f">Locality<input name="locality" required value="${esc(ed.locality)}" placeholder="e.g. Bandra West"></label>
+    <label class="f">City<input name="city" required value="${esc(ed.city)}" placeholder="e.g. Mumbai"></label>
+    <label class="f">Floor<input name="floor" value="${esc(ed.floor)}" placeholder="e.g. 12 of 30"></label>
+    <label class="f">Furnishing<select name="furnishing">${o(FURN,ed.furnishing)}</select></label>
+    <label class="f">Available from<input name="available" type="date" value="${esc(ed.available)}"></label>
+    <label class="f w3">Address / landmark <small>Shown to visitors. Keep the flat number private until the visit is confirmed.</small><input name="address" value="${esc(ed.address)}"></label>
+    <div class="f w3"><b style="font-size:14px;font-weight:500">Amenities</b><div class="amg">${AMEN.map(a=>`<label><input type="checkbox" name="am" value="${esc(a)}"${(ed.amenities||[]).includes(a)?' checked':''}>${esc(a)}</label>`).join('')}</div></div>
+    <div class="f w3" style="border:1px solid var(--line);border-radius:18px;padding:14px 16px;display:grid;gap:12px"><b style="font-size:14px;font-weight:600">HB Assurance details <small style="color:var(--mute);font-weight:400">shown to visitors on the listing</small></b>
+      <div><span style="font-size:14px">Who can rent</span><div class="amg">${WHO.map(a=>`<label><input type="checkbox" name="who" value="${a}"${whoOf(ed).includes(a)?' checked':''}>${a}</label>`).join('')}</div></div>
+      <label style="display:flex;gap:8px;align-items:center;font-size:14px"><input type="checkbox" name="socok" style="width:18px;height:18px;min-height:0;accent-color:#0b6b4f"${ed.socOk?' checked':''}>We confirmed these rules with the society (secretary or committee)</label>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">
+        <label class="f">Water source<select name="water">${o(WATER,ed.water||'')}</select></label>
+        <label class="f">Water hours<input name="waterHrs" value="${esc(ed.waterHrs)}" placeholder="e.g. 24 hours, or 6–9 AM"></label>
+        <label class="f">Power backup<select name="power">${o(POWER,ed.power||'')}</select></label>
+        <label class="f">Parking<select name="parking">${o(PARK,ed.parking||'')}</select></label>
+        <label class="f" style="grid-column:span 2">Known issues <small>Be honest. It builds trust.</small><input name="issues" value="${esc(ed.issues)}" placeholder="e.g. Kitchen tap leaks, owner fixing before move-in"></label>
+      </div>
+    </div>
+    <label class="f w3">Description<textarea name="desc" rows="4" placeholder="Highlights, views, nearby schools and metro, society rules…">${esc(ed.desc)}</textarea></label>
+    <div class="f w3"><b style="font-size:14px;font-weight:500">Photos</b><label class="drop" id="drop"><input type="file" id="pfile" accept="image/jpeg,image/png,image/webp" multiple><b style="font-weight:500">Upload photos</b><br><span style="color:var(--mute);font-size:14px">Tap to choose, or drop images here. JPG, PNG or WebP. The first photo is the cover.</span></label><div class="pgrid" id="pgrid"></div></div>
+    <label class="f">Owner name <small>private, for reports</small><input name="oname" value="${esc((owners[ed.id]||{}).name)}"></label>
+    <label class="f">Owner WhatsApp <small>private</small><input name="ophone" inputmode="tel" value="${esc((owners[ed.id]||{}).phone)}"></label>
+    <div class="f"></div>
+    <div class="f w3"><b style="font-size:14px;font-weight:500">Video tour <small style="color:var(--mute);font-weight:400">optional · MP4 or WebM, up to 30 seconds works best</small></b><div id="vbox"></div></div>
+    <label class="f">Status<select name="status"><option value="active"${ed.status==='active'?' selected':''}>Live</option><option value="rented"${ed.status==='rented'?' selected':''}>Rented / sold</option><option value="hidden"${ed.status==='hidden'?' selected':''}>Hidden</option></select></label>
+    <label class="f" style="align-self:end"><span style="display:flex;gap:8px;align-items:center;min-height:46px"><input type="checkbox" name="featured" style="width:20px;height:20px;min-height:0;accent-color:#111111"${ed.featured?' checked':''}>Show in "Most viewed"</span></label>
+  </div>
+  <div class="efoot"><div class="err" id="edErr"></div>${p?'<button class="btn ghost" type="button" id="edDel">Delete listing</button>':''}<button class="btn ghost" type="button" data-close="editor">Cancel</button><button class="btn" type="submit" id="edSave">${p?'Save changes':'Publish listing'}</button></div>`;
+  const kindSel=$('#edForm [name=kind]');const lab=()=>{const s=kindSel.value==='sale';$('#lPrice').firstChild.textContent=s?'Price (₹)':'Rent per month (₹)';$('#lDep').firstChild.textContent=s?'Maintenance per month (₹)':'Deposit (₹)'};kindSel.addEventListener('change',lab);lab();
+  renderPhotos();renderVideo();
+  $('#pfile').addEventListener('change',e=>{addFiles([...e.target.files]);e.target.value=''});
+  const dz=$('#drop');dz.addEventListener('dragover',e=>{e.preventDefault();dz.classList.add('over')});dz.addEventListener('dragleave',()=>dz.classList.remove('over'));dz.addEventListener('drop',e=>{e.preventDefault();dz.classList.remove('over');addFiles([...e.dataTransfer.files])});
+  $('#edDel')?.addEventListener('click',delListing);
+  $('#editor').classList.remove('hide');document.body.style.overflow='hidden';
+}
+function renderVideo(){
+  const v=$('#vbox');if(!v)return;const u=ed.video&&safeUrl(ed.video.url);
+  v.innerHTML=u?`<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><video src="${esc(u)}" style="width:220px;border-radius:12px" controls playsinline preload="metadata"></video><button class="btn ghost sm" type="button" id="vRm">Remove video</button></div>`:(vuploading?'<p style="color:var(--mute)">Uploading video…</p>':'<label class="drop" style="padding:14px"><input type="file" id="vfile" accept="video/mp4,video/webm,video/quicktime"><b style="font-weight:500">Upload a video tour</b></label>');
+  $('#vRm')?.addEventListener('click',()=>{ed.video=null;renderVideo()});
+  $('#vfile')?.addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;if(!assets){$('#edErr').textContent='Uploads need Editor access.';return}if(f.size>32*1024*1024){$('#edErr').textContent='Video is over 32 MB. Trim it or export at lower quality.';return}vuploading=true;renderVideo();try{const r=await assets.upload(f);ed.video={id:r.id,url:r.url||('/_blob/'+r.id)}}catch(x){$('#edErr').textContent=(x&&x.message)||'Video upload failed.'}vuploading=false;renderVideo()});
+}
+let vuploading=false;
+function renderPhotos(){
+  const g=$('#pgrid');if(!g)return;
+  g.innerHTML=ed.photos.map((x,i)=>`<div class="pt"><img src="${esc(safeUrl(x.url))}" alt="Photo ${i+1}">${i===0?'<span class="badge g cov">Cover</span>':''}<div class="pa">${i>0?`<button type="button" data-pcov="${i}">Make cover</button>`:'<span></span>'}<button type="button" data-prm="${i}" aria-label="Remove photo ${i+1}">Remove</button></div></div>`).join('')+(uploading?`<div class="pt up">Uploading ${uploading}…</div>`:'');
+}
+async function shrink(f,max=1800){
+  try{const bmp=await createImageBitmap(f);const s=Math.min(1,max/Math.max(bmp.width,bmp.height));if(s===1&&f.size<1.5e6)return f;const c=document.createElement('canvas');c.width=Math.round(bmp.width*s);c.height=Math.round(bmp.height*s);c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(b=>r(b||f),'image/jpeg',.86))}catch(e){return f}
+}
+async function addFiles(files){
+  if(!assets){$('#edErr').textContent='Photo uploads need Editor access on this page.';return}
+  const imgs=files.filter(f=>/^image\/(jpeg|png|webp)$/.test(f.type));
+  if(imgs.length<files.length)$('#edErr').textContent='Some files were skipped. Use JPG, PNG or WebP photos.';
+  for(const f of imgs){
+    uploading++;renderPhotos();
+    try{const b=await shrink(f);const r=await assets.upload(b);ed.photos.push({id:r.id,url:r.url||('/_blob/'+r.id)})}
+    catch(x){$('#edErr').textContent=(x&&x.message)||'A photo failed to upload.'}
+    uploading--;renderPhotos();
+  }
+}
+async function saveListing(e){
+  e.preventDefault();const f=e.target,err=$('#edErr');err.textContent='';
+  if(uploading||vuploading){err.textContent='Wait for uploads to finish.';return}
+  const val=n=>(f.elements[n].value||'').trim();
+  const num=n=>{const d=digits(val(n));return d?+d:0};
+  if(!val('title')){err.textContent='Add a title.';return}
+  if(!num('price')){err.textContent='Add the rent or price.';return}
+  if(!val('locality')||!val('city')){err.textContent='Add locality and city.';return}
+  const now=Date.now(),id=ed.id||rid();
+  const doc={title:val('title'),kind:val('kind'),type:val('type'),bhk:+val('bhk'),baths:+val('baths'),price:num('price'),deposit:num('deposit'),area:num('area'),locality:val('locality'),city:val('city'),floor:val('floor'),furnishing:val('furnishing'),who:[...f.querySelectorAll('[name=who]:checked')].map(x=>x.value),tenants:tenOf([...f.querySelectorAll('[name=who]:checked')].map(x=>x.value)),socOk:f.elements.socok.checked,water:val('water'),waterHrs:val('waterHrs'),power:val('power'),parking:val('parking'),issues:val('issues'),available:val('available'),address:val('address'),amenities:[...f.querySelectorAll('[name=am]:checked')].map(x=>x.value),desc:val('desc'),photos:ed.photos,video:ed.video||null,status:val('status'),verifiedAt:now,featured:f.elements.featured.checked,createdAt:ed.createdAt||now,updatedAt:now};
+  if(ed.sample)doc.sample=true;
+  const btn=$('#edSave');btn.disabled=true;btn.textContent='Saving…';
+  try{
+    await db.doc('properties/'+id).set(doc);
+    const on=val('oname'),op=digits(val('ophone'));if(on||op||owners[id])await db.doc('owners/'+id).set({name:on,phone:op,updatedAt:now}).catch(()=>{});
+    const keep=new Set(ed.photos.map(x=>x.id));for(const pid of edOrig)if(!keep.has(pid))assets?.delete(pid).catch(()=>{});
+    closeOv('editor');toast(ed.id?'Listing updated':'Listing published');
+  }catch(x){err.textContent=x&&x.code==='quota_exceeded'?'Storage is full. Delete old listings first.':'Could not save. Try again.';btn.disabled=false;btn.textContent='Save'}
+}
+let delArm=0;
+async function delListing(){
+  const b=$('#edDel');if(Date.now()-delArm>4000){delArm=Date.now();b.textContent='Tap again to delete';return}
+  try{await db.doc('properties/'+ed.id).delete();for(const pid of edOrig)assets?.delete(pid).catch(()=>{});closeOv('editor');toast('Listing deleted')}catch(x){$('#edErr').textContent='Could not delete. Try again.'}
+}
+
+/* ---------- settings + hero ---------- */
+function setPic(el,u,fallback){if(!el)return;const k=u||'none';if(el.dataset.u===k)return;el.dataset.u=k;el.innerHTML=u?`<img src="${esc(u)}" alt="">`:fallback}
+function renderHero(){
+  const h=safeUrl(settings.heroUrl),w=safeUrl(settings.howUrl)||h||(()=>{const p=live().find(p=>(p.photos||[]).length);return p?safeUrl(p.photos[0].url):''})();
+  document.body.classList.toggle('photo',!!h);setPic($('#hpic'),h,'<div class="ph0"></div>');setPic($('#heroPrev'),h,'<div class="ph0" style="width:100%;height:100%;background:var(--soft)"></div>');
+  const hp=$('#howpic');const badge=hp.querySelector('.badge2').outerHTML;const k=w||'none';if(hp.dataset.u!==k){hp.dataset.u=k;hp.innerHTML=(w?`<img src="${esc(w)}" alt="">`:'<div class="noimg"></div>')+badge}
+}
+function renderFoot(){
+  const s=settings;const bits=[s.phone&&`Call ${esc(s.phone)}`,s.email&&esc(s.email),s.address&&esc(s.address)].filter(Boolean);
+  const wa=waNum(s.whatsapp);if(wa.length>=11){bits.push(`<a href="https://wa.me/${wa}" target="_blank" rel="noopener">WhatsApp us</a>`);$('#fab').href='https://wa.me/'+wa;$('#fab').classList.remove('hide')}else $('#fab').classList.add('hide');
+  $('#foot').innerHTML=bits.join(' · ')||'Homes for rent and sale';
+  if(isAdmin&&!document.activeElement?.closest('#setForm')){$('#sWa').value=s.whatsapp||'';$('#sPh').value=s.phone||'';$('#sEm').value=s.email||'';$('#sAd').value=s.address||'';$('#sBr').value=s.brokerage??'';$('#sRera').value=s.rera||'';const sp=s.svcPrices||[];$('#sP1').value=sp[0]||'';$('#sP2').value=sp[1]||'';$('#sP3').value=sp[2]||'';$('#sSince').value=s.since||'';$('#sRr').value=s.refReward||'';$('#sRd').value=s.refDisc||'';$('#sUrl').value=s.siteUrl||''}
+  renderHero();
+}
+async function saveSettings(extra){await db.doc('settings/site').set({...settings,whatsapp:digits($('#sWa').value),phone:$('#sPh').value.trim(),email:$('#sEm').value.trim(),address:$('#sAd').value.trim(),brokerage:$('#sBr').value===''?'':+$('#sBr').value,rera:$('#sRera').value.trim(),svcPrices:[digits($('#sP1').value),digits($('#sP2').value),digits($('#sP3').value)],refReward:digits($('#sRr').value),refDisc:digits($('#sRd').value),siteUrl:/^https:\/\//.test($('#sUrl').value.trim())?$('#sUrl').value.trim():'',since:digits($('#sSince').value),...extra,updatedAt:Date.now()})}
+async function uploadSetting(f,key){
+  if(!f)return;if(!assets){toast('Uploads need Editor access');return}
+  if(!/^image\/(jpeg|png|webp)$/.test(f.type)){toast('Use a JPG, PNG or WebP photo');return}
+  toast('Uploading photo…');
+  try{const old=settings[key+'Id'];const r=await assets.upload(await shrink(f,2400));await saveSettings({[key+'Id']:r.id,[key+'Url']:r.url||('/_blob/'+r.id)});if(old)assets.delete(old).catch(()=>{});toast('Photo updated')}
+  catch(x){toast((x&&x.message)||'Upload failed')}
+}
+
+/* ---------- routing ---------- */
+function route(){
+  const h=location.hash.slice(1);
+  const v=h==='admin'&&isAdmin?'admin':h==='my-visits'?'my-visits':'home';
+  $('#home').classList.toggle('hide',v!=='home');$('#admin').classList.toggle('hide',v!=='admin');$('#my-visits').classList.toggle('hide',v!=='my-visits');
+  $('#top').classList.toggle('solid',v!=='home');
+  $$('[data-nav]').forEach(a=>a.classList.toggle('on',a.dataset.nav===v));
+  if(v==='my-visits')renderMine();
+  renderCbar();
+  if(v==='home'&&h&&!['how','browse','localities','most','calc','market','alerts','estimate','trust','paperwork'].includes(h)&&props.some(p=>p.id===h)&&(!cur||cur.id!==h))openDetail(h);
+  if(v!=='home'||!h)window.scrollTo(0,0);
+}
+function renderAll(){calc();renderMost();renderLocs();renderGrid();renderAreas();renderCbar();if(isAdmin){renderKpis();renderBooks();renderLeads();renderAlerts();renderSvcAdmin();renderAdminList()}renderFoot();renderTrust();renderSvc()}
+
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
+  if(d.open){openDetail(d.open)}
+  else if(d.close){closeOv(d.close)}
+  else if('owner' in d){openOwner()}
+  else if(d.g){go(+d.g)}
+  else if(d.c){const tr=$('#track');tr.scrollBy({left:+d.c*tr.clientWidth*.9,behavior:'smooth'})}
+  else if(d.t!=null&&t.closest('#thumbs')){const tr=$('#gtrack');tr.scrollTo({left:+d.t*tr.clientWidth,behavior:'smooth'})}
+  else if(d.day){sel.date=d.day;$$('.day').forEach(b=>b.setAttribute('aria-pressed',b===t));refreshSlots()}
+  else if(d.slot){sel.slot=d.slot;$$('.slots .chip').forEach(b=>b.setAttribute('aria-pressed',b===t))}
+  else if(d.cat){F.cat=d.cat;renderGrid()}
+  else if(d.guide){openGuide(d.guide)}
+  else if(d.gsee){closeOv('guide');F.q=d.gsee;$('#q').value=d.gsee;const p=live().find(x=>x.locality===d.gsee);if(p&&!inCat(p))F.cat=p.kind||'rent';renderGrid();$('#browse').scrollIntoView({behavior:'smooth'})}
+  else if(d.galert){closeOv('guide');aSel=new Set([d.galert]);renderAreas();$('#alerts').scrollIntoView({behavior:'smooth'})}
+  else if(d.fav){toggleFav(d.fav,t)}
+  else if(d.area){aSel.has(d.area)?aSel.delete(d.area):aSel.add(d.area);renderAreas()}
+  else if(d.cview){closeOv('compare');openDetail(d.cview)}
+  else if(d.crm){toggleFav(d.crm);openCompare()}
+  else if(d.loc){F.q=d.loc;$('#q').value=d.loc;const p=live().find(x=>x.locality===d.loc);if(p&&!inCat(p))F.cat=p.kind||'rent';renderGrid();$('#browse').scrollIntoView({behavior:'smooth'})}
+  else if(d.tab){$$('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',b===t));['visits','leads','listings','alerts','services','refer','settings'].forEach(n=>$('#tab-'+n).classList.toggle('hide',n!==d.tab))}
+  else if(d.vs){vsFilter=d.vs;$$('[data-vs]').forEach(b=>b.setAttribute('aria-pressed',b===t));renderBooks()}
+  else if(d.vset){setItem('bookings',books,'visits',d.d,d.v,d.vset)}
+  else if(d.lset){setItem('leads',leads,'items',d.d,d.v,d.lset)}
+  else if(d.report){openReport(d.report)}
+  else if(d.sset){setItem('services',svcs,'items',d.d,d.v,d.sset)}
+  else if(d.rset){setItem('referrals',refs,'items',d.d,d.v,d.rset)}
+  else if(d.aset){setItem('alerts',alerts,'items',d.d,d.v,d.aset)}
+  else if(d.verify){db.doc('properties/'+d.verify).update({verifiedAt:Date.now()}).then(()=>toast('Marked as still available')).catch(()=>toast('Could not update. Try again.'))}
+  else if(d.edit){openEditor(d.edit)}
+  else if(d.view){openDetail(d.view)}
+  else if(d.pcov){const i=+d.pcov;ed.photos.unshift(...ed.photos.splice(i,1));renderPhotos()}
+  else if(d.prm){ed.photos.splice(+d.prm,1);renderPhotos()}
+  else if(t.id==='addProp'){openEditor(null)}
+  else if(t.id==='fClear'){Object.assign(F,{q:'',bhk:'',furn:'',type:'',budget:'',sort:'new',maxRent:0,office:''});$('#fOffice').value='';$('#q').value='';['#fBhk','#bhkTop','#fFurn','#fType'].forEach(s=>$(s).value='');$('#fSort').value='new';renderGrid()}
+});
+['detail','editor','owner','guide','compare','report'].forEach(id=>$('#'+id).addEventListener('click',e=>{if(e.target.id===id)closeOv(id)}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){for(const id of ['report','guide','compare','owner','editor','detail'])if(!$('#'+id).classList.contains('hide')){closeOv(id);break}}});
+$('#track').addEventListener('scroll',()=>{clearTimeout(dots.t);dots.t=setTimeout(dots,80)},{passive:true});
+const ro=new ResizeObserver(()=>dots());ro.observe($('#track'));
+$('#searchForm').addEventListener('submit',e=>{e.preventDefault();F.q=$('#q').value.trim();F.bhk=$('#bhkTop').value;$('#fBhk').value=F.bhk;F.budget=$('#budgetTop').value;renderGrid();$('#browse').scrollIntoView({behavior:'smooth'})});
+$('#q').addEventListener('input',e=>{F.q=e.target.value.trim();renderGrid()});
+$('#bhkTop').addEventListener('change',e=>{F.bhk=e.target.value;$('#fBhk').value=F.bhk;renderGrid()});
+$('#budgetTop').addEventListener('change',e=>{F.budget=e.target.value;renderGrid()});
+$('#fBhk').addEventListener('change',e=>{F.bhk=e.target.value;$('#bhkTop').value=F.bhk;renderGrid()});
+$('#fFurn').addEventListener('change',e=>{F.furn=e.target.value;renderGrid()});
+$('#fType').addEventListener('change',e=>{F.type=e.target.value;renderGrid()});
+$('#fBudget').addEventListener('change',e=>{F.budget=e.target.value;renderGrid()});
+$('#fSort').addEventListener('change',e=>{F.sort=e.target.value;renderGrid()});
+$('#aq').addEventListener('input',renderAdminList);
+$('#edForm').addEventListener('submit',saveListing);
+$('#setForm').addEventListener('submit',async e=>{e.preventDefault();try{await saveSettings({});toast('Settings saved')}catch(x){toast('Could not save settings')}});
+$('#heroFile').addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';uploadSetting(f,'hero')});
+$('#howFile').addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';uploadSetting(f,'how')});
+window.addEventListener('hashchange',route);
+
+
+/* ---------- count-up, reveal ---------- */
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function countTo(el,n){if(!el)return;const from=+el.dataset.n||0;el.dataset.n=n;if(RM||from===n){el.textContent=n;return}const t0=performance.now(),d=900;const step=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=Math.round(from+(n-from)*e);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.id==='market')growBars();if(e.target.id==='calc')calc()}},{threshold:.12}):null;
+$$('.rv').forEach(el=>io?io.observe(el):el.classList.add('in'));
+
+/* ---------- infographic ---------- */
+function drawBars(){
+  const rows=[...RATES.map(([l,r])=>({l,r})),{l:'Ahmedabad avg',r:CITY,avg:true}].sort((a,b)=>b.r-a.r),max=rows[0].r;
+  $('#bars').innerHTML=rows.map(x=>`<div class="bar${x.avg?' avg':''}"><span>${esc(x.l)}</span><div class="t"><i data-w="${(x.r/max*100).toFixed(1)}"></i></div><b>${esc(inr(x.r*1100))}<small>₹${x.r}/sq ft</small></b></div>`).join('');
+}
+function growBars(){$$('#bars i').forEach(i=>i.style.width=i.dataset.w+'%')}
+drawBars();
+
+/* ---------- rent calculator ---------- */
+const CC=[['Rent','var(--acc)'],['Living expenses','#8a8a8a'],['EMIs','#b9b9b4'],['Savings','#7cc4a8'],['Left over','var(--track)']];
+function calc(){
+  const v=id=>+$('#'+id).value||0;const S=v('cSal'),O=v('cOth'),E=v('cExp'),M=v('cEmi'),sp=v('cSav');
+  $('#oSal').textContent=inr(S);$('#oOth').textContent=inr(O);$('#oExp').textContent=inr(E);$('#oEmi').textContent=inr(M);$('#oSav').textContent=sp+'%';
+  const inc=S+O,sav=Math.round(inc*sp/100),left=inc-E-M-sav;
+  const comf=Math.max(0,Math.floor(Math.min(.30*inc,left)/500)*500),str=Math.max(0,Math.floor(Math.min(.40*inc,left)/500)*500);
+  if(left<=0){$('#rComf').innerHTML='₹0<small> /month</small>';$('#rStretch').textContent='Your expenses, EMIs and savings goal already use all of your income. Lower one of them to see a rent range.'}
+  else{$('#rComf').innerHTML=esc(inr(comf))+'<small> /month</small>';$('#rStretch').textContent=(str>comf?`Up to ${inr(str)} if you stretch. `:'')+`That's ${Math.round(comf/inc*100)}% of your household income; most advisers suggest keeping rent near 30%.`}
+  const parts=[comf,E,M,sav,Math.max(0,inc-comf-E-M-sav)],tot=parts.reduce((a,b)=>a+b,0)||1;
+  $('#rStack').innerHTML=parts.map((x,i)=>`<i style="background:${CC[i][1]}" data-w="${(x/tot*100).toFixed(2)}"></i>`).join('');
+  requestAnimationFrame(()=>$$('#rStack i').forEach(i=>i.style.width=i.dataset.w+'%'));
+  $('#rLegend').innerHTML=parts.map((x,i)=>`<li><i style="background:${CC[i][1]};${i===4?'border:1px solid var(--mute)':''}"></i><span>${CC[i][0]}</span><b>${esc(inr(x))}</b></li>`).join('');
+  const b=settings.brokerage,bm=(b===''||b==null||isNaN(+b))?0:+b,up=comf*3+Math.round(comf*bm);
+  $('#rMove').innerHTML=comf?`<b>Keep about ${esc(inr(up))} ready to move in.</b> That covers 2 months' refundable deposit and the first month's rent${bm?` plus ${bm} month${bm===1?'':'s'} brokerage`:''} at ${esc(inr(comf))}/month.`:'Set your numbers above to see how much to keep ready for moving in.';
+  $('#rLocList').innerHTML=RATES.map(([l,r])=>`<span class="${r*1100<=comf?'':'no'}">${esc(l)} · ${esc(inr(r*1100))}</span>`).join('');
+  const n=live().filter(p=>(p.kind||'rent')==='rent'&&p.status!=='rented'&&+p.price<=comf).length;
+  const g=$('#rGo');g.disabled=!comf;g.textContent=comf?(n?`See ${n} home${n>1?'s':''} up to ${inr(comf)}/month`:`No listed homes under ${inr(comf)} yet. Ask us`):'See homes in your budget';g.dataset.max=comf;g.dataset.n=n;
+}
+$('#calcForm').addEventListener('input',calc);
+$('#rGo').addEventListener('click',e=>{const t=e.currentTarget;if(+t.dataset.n){F.cat='rent';F.maxRent=+t.dataset.max;renderGrid();$('#browse').scrollIntoView({behavior:'smooth'})}else{const w=waNum(settings.whatsapp);if(w.length>=11)window.open('https://wa.me/'+w+'?text='+encodeURIComponent('Hi HB Rental, I am looking for a rental up to '+inr(+t.dataset.max)+'/month in Ahmedabad.'),'_blank');else $('#browse').scrollIntoView({behavior:'smooth'})}});
+calc();
+
+
+/* ---------- i18n ---------- */
+const I18N={gu:{nav_ref:'રેફર કરો અને કમાઓ',ref_tag:'રેફર કરો અને કમાઓ',ref_h:'HB Rental શેર કરો. બંનેને ફાયદો.',ref_you:'તમારા માટે, દરેક મિત્ર જે ઘરમાં શિફ્ટ થાય',ref_friend:'તમારા મિત્રને બ્રોકરેજમાં છૂટ',nav_home:'હોમ',nav_props:'પ્રોપર્ટી',nav_calc:'ભાડું કેલ્ક્યુલેટર',nav_loc:'વિસ્તાર માર્ગદર્શિકા',nav_how:'કેવી રીતે કામ કરે છે',nav_visits:'મારી વિઝિટ',list_prop:'પ્રોપર્ટી લિસ્ટ કરો',hero_h1:'તમારું નવું ઘર શોધવું હવે સરળ છે',hero_p:'સાચા ફોટા, સ્પષ્ટ ભાવ અને એક મિનિટમાં વિઝિટ બુકિંગ સાથે ફ્લેટ અને મકાન ભાડે લો કે ખરીદો.',hero_cta:'પ્રોપર્ટી જુઓ',st_homes:'લિસ્ટ થયેલા ઘર',st_locs:'વિસ્તારો',st_visits:'સાઇટ વિઝિટ',tab_rent:'ભાડે',tab_buy:'ખરીદો',s_loc:'વિસ્તાર અથવા શહેર',s_budget:'બજેટ',s_btn:'શોધો',most_h:'સૌથી વધુ જોવાયેલા',most_p:'આ અઠવાડિયે લોકો જે ઘર જોવા જઈ રહ્યા છે. કોઈપણ લિસ્ટિંગમાંથી સીધી વિઝિટ બુક કરો.',calc_h:'તમે કેટલું ભાડું ચૂકવી શકો?',calc_p:'તમારો માસિક પગાર અને નિયમિત ખર્ચ લખો. અમે યોગ્ય ભાડું સૂચવીશું અને બજેટમાં આવતા ઘર બતાવીશું.',how_h:'ઘર શોધવાની સૌથી સરળ રીત',how_p:'પહેલા ફોટાથી લઈને ચાવી સુધી, HB Rentalનો એક સલાહકાર તમારી સાથે રહે છે.',loc_h:'વિસ્તાર માર્ગદર્શિકા',loc_p:'વિસ્તાર પર ટેપ કરો: સામાન્ય ભાડું, નજીકની જગ્યાઓ અને ત્યાંના અમારા ઘર.',alert_h:'યોગ્ય ઘર ન મળ્યું? WhatsApp પર એલર્ટ મેળવો',alert_p:'તમારું બજેટ અને વિસ્તાર જણાવો. મેળ ખાતું ઘર લિસ્ટ થતાં જ અમે તમને સંદેશ મોકલીશું.',est_h:'તમારા ઘરને કેટલું ભાડું મળી શકે?',est_p:'માલિકો માટે: વિસ્તાર, BHK અને સાઇઝ પસંદ કરો અને હાલના બજાર દર પરથી અંદાજ મેળવો. પછી અમારી સાથે મફત લિસ્ટ કરો.',cta_h1:'પ્રોપર્ટીના માલિક છો?',cta_h2:'HB Rental સાથે લિસ્ટ કરો.',cta_p:'થોડી વિગતો શેર કરો, અમારી ટીમ ફોટા, ભાવ અને લિસ્ટિંગ માટે તમને કોલ કરશે.',cta_btn:'તમારી પ્રોપર્ટી લિસ્ટ કરો',compare:'સરખામણી કરો',nav_pw:'ભાડા કરાર',pw_h:'ભાડા કરાર અને કાગળકામ, અમે સંભાળીએ',pw_p:'લાઇનમાં ઊભા રહેવાની જરૂર નથી. જરૂરી સેવા પસંદ કરો, દસ્તાવેજ, એપોઇન્ટમેન્ટ અને ફોલો-અપ અમારી ટીમ સંભાળશે.',month:'/મહિને',cat_rent:'ભાડે ફ્લેટ અને મકાન',cat_sale:'વેચાણ માટે ફ્લેટ અને મકાન'},
+hi:{nav_ref:'रेफ़र करें और कमाएँ',ref_tag:'रेफ़र करें और कमाएँ',ref_h:'HB Rental शेयर करें। दोनों का फ़ायदा।',ref_you:'आपके लिए, हर उस दोस्त पर जो घर में शिफ्ट हो',ref_friend:'आपके दोस्त को ब्रोकरेज में छूट',nav_home:'होम',nav_props:'प्रॉपर्टी',nav_calc:'किराया कैलकुलेटर',nav_loc:'इलाका गाइड',nav_how:'कैसे काम करता है',nav_visits:'मेरी विज़िट',list_prop:'प्रॉपर्टी लिस्ट करें',hero_h1:'नया घर ढूँढना अब आसान है',hero_p:'असली फ़ोटो, साफ़ कीमत और एक मिनट में विज़िट बुकिंग के साथ फ़्लैट और मकान किराए पर लें या खरीदें।',hero_cta:'प्रॉपर्टी देखें',st_homes:'लिस्टेड घर',st_locs:'इलाके',st_visits:'साइट विज़िट',tab_rent:'किराए पर',tab_buy:'खरीदें',s_loc:'इलाका या शहर',s_budget:'बजट',s_btn:'खोजें',most_h:'सबसे ज़्यादा देखे गए',most_p:'इस हफ़्ते लोग जो घर देखने जा रहे हैं। किसी भी लिस्टिंग से सीधे विज़िट बुक करें।',calc_h:'आप कितना किराया दे सकते हैं?',calc_p:'अपनी मासिक सैलरी और नियमित ख़र्च डालें। हम सही किराया बताएँगे और बजट में आने वाले घर दिखाएँगे।',how_h:'घर ढूँढने का सबसे आसान तरीका',how_p:'पहली फ़ोटो से चाबी तक, HB Rental का एक सलाहकार आपके साथ रहता है।',loc_h:'इलाका गाइड',loc_p:'किसी इलाके पर टैप करें: आम किराया, आसपास क्या है और वहाँ हमारे घर।',alert_h:'सही घर नहीं मिला? WhatsApp पर अलर्ट पाएँ',alert_p:'अपना बजट और इलाका बताएँ। मेल खाता घर लिस्ट होते ही हम आपको संदेश भेजेंगे।',est_h:'आपके घर को कितना किराया मिल सकता है?',est_p:'मालिकों के लिए: इलाका, BHK और साइज़ चुनें और मौजूदा बाज़ार दर से अनुमान पाएँ। फिर हमारे साथ मुफ़्त लिस्ट करें।',cta_h1:'प्रॉपर्टी के मालिक हैं?',cta_h2:'HB Rental के साथ लिस्ट करें।',cta_p:'कुछ जानकारी दें, हमारी टीम फ़ोटो, कीमत और लिस्टिंग के लिए आपको कॉल करेगी।',cta_btn:'अपनी प्रॉपर्टी लिस्ट करें',compare:'तुलना करें',nav_pw:'किराया अनुबंध',pw_h:'किराया अनुबंध और कागज़ी काम, हम संभालें',pw_p:'लाइन में लगने की ज़रूरत नहीं। ज़रूरी सेवा चुनें, दस्तावेज़, अपॉइंटमेंट और फ़ॉलो-अप हमारी टीम संभालेगी।',month:'/महीना',cat_rent:'किराए के लिए फ़्लैट और मकान',cat_sale:'बिक्री के लिए फ़्लैट और मकान'}};
+const EN={month:'/month',compare:'Compare'};$$('[data-i18n]').forEach(el=>{EN[el.dataset.i18n]=el.textContent});
+let lang='en';try{lang=localStorage.getItem('hb_lang')||'en'}catch(e){}
+function t(k){return (lang!=='en'&&I18N[lang]&&I18N[lang][k])||EN[k]||''}
+function applyLang(){document.documentElement.lang=lang==='en'?'en':lang;$$('[data-i18n]').forEach(el=>{const v=t(el.dataset.i18n);if(v)el.textContent=v});$('#lang').value=lang}
+$('#lang').addEventListener('change',e=>{lang=e.target.value;try{localStorage.setItem('hb_lang',lang)}catch(x){}applyLang();renderGrid();renderMost();renderCbar()});
+
+/* ---------- places ---------- */
+const LOC={'Bodakdev':[23.0395,72.5063],'Satellite':[23.0300,72.5170],'Prahlad Nagar':[23.0120,72.5100],'Vastrapur':[23.0377,72.5290],'Thaltej':[23.0500,72.5000],'South Bopal':[23.0170,72.4700],'Shela':[23.0050,72.4500],'Gota':[23.1000,72.5400],'Chandkheda':[23.1100,72.5850],'Shilaj':[23.0560,72.4790],'Makarba':[22.9970,72.4990],'Jodhpur':[23.0200,72.5260],'Bopal':[23.0330,72.4650]};
+const OFFICE={sg:['SG Highway (Iscon / Prahlad Nagar)',23.0225,72.5070],sci:['Science City / Sola',23.0780,72.4950],gift:['GIFT City',23.1620,72.6840],cg:['CG Road / Navrangpura',23.0300,72.5580],ashram:['Ashram Road',23.0400,72.5710],air:['Ahmedabad Airport',23.0730,72.6260],sanand:['Sanand',22.9920,72.3810]};
+$('#fOffice').innerHTML='<option value="">Near my office…</option>'+Object.entries(OFFICE).map(([k,v])=>`<option value="${k}">${esc(v[0])}</option>`).join('');
+$('#fOffice').addEventListener('change',e=>{F.office=e.target.value;renderGrid()});
+function distTo(p){if(!F.office)return null;const a=LOC[p.locality];if(!a)return null;const o=OFFICE[F.office],R=6371,r=x=>x*Math.PI/180,dl=r(o[1]-a[0]),dg=r(o[2]-a[1]);const h=Math.sin(dl/2)**2+Math.cos(r(a[0]))*Math.cos(r(o[1]))*Math.sin(dg/2)**2;const d=2*R*Math.asin(Math.sqrt(h));return d<1?'<1':Math.round(d)}
+
+/* ---------- area guides ---------- */
+const GUIDE={'Bodakdev':['One of the most sought-after western neighbourhoods, between SG Highway and Vastrapur. Premium towers, wide roads and plenty of cafés along Sindhu Bhavan Road.',['Families','Professionals','Premium'],['Sindhu Bhavan Road','Vastrapur Lake','SG Highway offices']],
+'Satellite':['An established central-west area with older societies and busy markets around Shivranjani and Jodhpur cross roads.',['Families','Established'],['Shivranjani Cross Roads','132 Ft Ring Road BRTS','Jodhpur Cross Roads']],
+'Prahlad Nagar':['A planned, corporate-friendly area with offices along Corporate Road and a large public garden.',['Professionals','Couples'],['Prahlad Nagar Garden','Corporate Road','SG Highway']],
+'Vastrapur':['A green central-west area around Vastrapur Lake, with malls nearby and IIM Ahmedabad close by.',['Families','Students'],['Vastrapur Lake','IIM Ahmedabad','Shopping malls nearby']],
+'Thaltej':['On the northern stretch of SG Highway, popular with professionals and connected by the metro at Thaltej.',['Professionals','Metro access'],['SG Highway','Thaltej metro','Drive-In Road']],
+'South Bopal':['A newer western suburb with gated societies, schools and shopping, good value compared with Bodakdev.',['Families','Value'],['Bopal-Ambli Road','SP Ring Road','Gated societies']],
+'Shela':['A fast-growing area beyond South Bopal with new high-rise projects and clubhouse amenities.',['Families','New projects'],['SP Ring Road','Clubhouse projects','South Bopal']],
+'Gota':['A northern area along SG Highway towards Gandhinagar, with newer and more affordable societies.',['Value','Gandhinagar commuters'],['Vaishno Devi Circle','SG Highway','Road to Gandhinagar']],
+'Chandkheda':['North Ahmedabad, affordable and close to Motera and the road to Gandhinagar.',['Value','Students'],['Visat Circle','Motera','Road to Gandhinagar']],
+'Shilaj':['A quieter, greener area just west of Thaltej, with bungalows and low-rise homes.',['Bungalows','Quiet'],['Thaltej','SP Ring Road','SG Highway']],
+'Makarba':['South of Prahlad Nagar along SG Highway, with newer towers and offices close by.',['Professionals','New projects'],['SG Highway','Prahlad Nagar','Sarkhej']],
+'Jodhpur':['A residential pocket next to Satellite with established societies, close to Prahlad Nagar.',['Families','Established'],['Satellite','Prahlad Nagar','132 Ft Ring Road']],
+'Bopal':['A western suburb next to South Bopal with a mix of societies and bungalows.',['Families','Value'],['South Bopal','SP Ring Road','Ghuma']]};
+function rateOf(l){const r=RATES.find(x=>x[0]===l);return r?r[1]:null}
+function openGuide(l){
+  const g=GUIDE[l],r=rateOf(l),homes=live().filter(p=>p.locality===l),rent=homes.filter(p=>(p.kind||'rent')==='rent'),sale=homes.filter(p=>p.kind==='sale');
+  const kv=[r?[inr(r*1100),'typical 1,100 sq ft 2 BHK rent']:null,r?['₹'+r+'/sq ft','average monthly rent']:null,[homes.length,'HB Rental homes here'],rent.length?[inr(Math.min(...rent.map(p=>+p.price))),'lowest rent listed']:null,sale.length?[inr(Math.min(...sale.map(p=>+p.price))),'lowest sale price listed']:null].filter(Boolean);
+  $('#guideBody').innerHTML=`<p class="lab" style="color:var(--acc);font-weight:600;margin:0 0 6px">Area guide · Ahmedabad</p><h2>${esc(l)}</h2><p style="color:var(--mute)">${esc(g?g[0]:'A residential area of Ahmedabad.')}</p>
+  <div class="kv">${kv.map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('')}</div>
+  ${g?`<h4>Good for</h4><div class="tags">${g[1].map(x=>`<span>${esc(x)}</span>`).join('')}</div><h4>Nearby</h4><ul>${g[2].map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+  ${r?'<p style="color:var(--mute);font-size:12px;margin-top:14px">Rent figures: Square Yards average rents per sq ft, March 2026; estimates vary by building.</p>':''}
+  <div class="acts">${homes.length?`<button class="btn" type="button" data-gsee="${esc(l)}">See ${homes.length} home${homes.length>1?'s':''} in ${esc(l)}</button>`:''}<button class="btn ghost" type="button" data-galert="${esc(l)}">Get alerts for ${esc(l)}</button></div>`;
+  $('#guide').classList.remove('hide');document.body.style.overflow='hidden';
+}
+
+/* ---------- trust strip ---------- */
+function renderTrust(){
+  const s=settings,items=[['shield','No money before you visit','No token, no holding amount, no paid plans.'],['check','Availability checked every 14 days','Homes not re-confirmed are taken off the site automatically.'],['key','Move-in cost shown upfront','Rent, deposit and brokerage on every listing.'],['cal','Visits 7 days a week','Pick a 2-hour slot that suits you.']];
+  if(s.rera)items.unshift(['home','GujRERA registered agent','Reg. no. '+s.rera]);
+  if(s.since)items.push(['pin','In Ahmedabad since '+s.since,s.address||'Local team, local knowledge.']);
+  else if(s.address)items.push(['pin','Visit our office',s.address]);
+  $('#tgrid').innerHTML=items.slice(0,4).map(([i,b,sm])=>`<div><span class="ic">${ic(i)}</span><span><b>${esc(b)}</b><span>${esc(sm)}</span></span></div>`).join('');
+}
+
+/* ---------- shortlist & compare ---------- */
+let saved=[];try{saved=JSON.parse(localStorage.getItem('hb_saved')||'[]')}catch(e){saved=[]}
+function toggleFav(id,btn){saved=saved.includes(id)?saved.filter(x=>x!==id):[id,...saved].slice(0,12);try{localStorage.setItem('hb_saved',JSON.stringify(saved))}catch(e){}$$(`[data-fav="${CSS.escape(id)}"]`).forEach(b=>b.setAttribute('aria-pressed',saved.includes(id)));renderCbar();if(btn&&saved.includes(id))toast('Saved. Compare it with others from the bar below.')}
+function renderCbar(){const n=saved.filter(id=>props.some(p=>p.id===id)).length;$('#cbar').classList.toggle('hide',!n||!$('#home').offsetParent);$('#cbarTxt').textContent=`♥ ${n} saved`;$('#cbarGo').textContent=n>1?t('compare'):'View'}
+function miTotal(p){const r=+p.price||0,b=settings.brokerage,bm=(b===''||b==null||isNaN(+b))?0:+b;return r+(+p.deposit||0)+Math.round(r*bm)}
+function openCompare(){
+  const L=saved.map(id=>props.find(p=>p.id===id)).filter(Boolean).slice(0,4);
+  if(!L.length){closeOv('compare');return}
+  const rentPer=p=>+p.area?Math.round(p.price/p.area):null;
+  const rows=[['',p=>cover(p)],['Home',p=>`<b>${esc(p.title)}</b><br><span style="color:var(--mute)">${esc([p.locality,p.city].filter(Boolean).join(', '))}</span>`],
+   ['Price',p=>`<b>${esc(p.kind==='sale'?inr(p.price):inr(p.price)+'/mo')}</b>`,p=>+p.price],
+   ['Move-in cost',p=>p.kind==='sale'?'—':esc(inr(miTotal(p))),p=>p.kind==='sale'?null:miTotal(p)],
+   ['Deposit / maint.',p=>p.deposit?esc(inr(p.deposit)):'—'],
+   ['Size',p=>p.area?esc((+p.area).toLocaleString('en-IN'))+' sq ft':'—',p=>-(+p.area||0)],
+   [p0=>'Per sq ft',p=>rentPer(p)?'₹'+rentPer(p).toLocaleString('en-IN'):'—',p=>rentPer(p)],
+   ['BHK · baths',p=>esc(bhkLabel(p))+' · '+(p.baths||'—')],['Furnishing',p=>esc(p.furnishing||'—')],
+   ['Availability',p=>isStale(p)?'Needs check':'Checked '+esc(agoTxt(vAt(p)))],
+   ['',p=>`<div class="acts" style="justify-content:flex-start"><button class="btn sm" type="button" data-cview="${esc(p.id)}">View & book</button><button class="btn ghost sm" type="button" data-crm="${esc(p.id)}">Remove</button></div>`]];
+  const mk=(label,fn,score)=>{let best=null;if(score&&L.length>1){const vals=L.map(score).filter(v=>v!=null);if(vals.length>1)best=Math.min(...vals)}return `<tr><th>${typeof label==='function'?label():esc(label)}</th>${L.map(p=>{const v=score?score(p):null;return `<td class="${best!=null&&v===best?'best':''}">${fn(p)}</td>`}).join('')}</tr>`};
+  $('#cmpBody').innerHTML=`<h2>Compare your saved homes</h2><p style="color:var(--mute);margin:-6px 0 14px">Best value in each row is highlighted.</p><div class="cmp"><table>${rows.map(r=>mk(...r)).join('')}</table></div>`;
+  $('#compare').classList.remove('hide');document.body.style.overflow='hidden';
+}
+$('#cbarGo').addEventListener('click',()=>{const L=saved.filter(id=>props.some(p=>p.id===id));L.length>1?openCompare():openDetail(L[0])});
+
+/* ---------- alerts ---------- */
+let aSel=new Set();
+function renderAreas(){const names=[...new Set([...RATES.map(r=>r[0]),...live().map(p=>p.locality).filter(Boolean),'Vastrapur','Thaltej','Gota','Chandkheda'])];$('#aAreas').innerHTML=names.map(n=>`<button type="button" class="chip" data-area="${esc(n)}" aria-pressed="${aSel.has(n)}">${esc(n)}</button>`).join('')}
+$('#alForm').addEventListener('submit',async e=>{
+  e.preventDefault();const err=$('#aErr');err.textContent='';
+  const A={id:rid(),kind:$('#aKind').value,bhk:$('#aBhk').value,max:+digits($('#aMax').value)||0,areas:[...aSel],name:$('#aName').value.trim(),phone:digits($('#aPhone').value),status:'new',createdAt:Date.now()};
+  if(A.name.length<2){err.textContent='Enter your name.';return}
+  if(A.phone.length<10){err.textContent='Enter a valid 10-digit WhatsApp number.';return}
+  const b=$('#aGo');b.disabled=true;b.textContent='Saving…';
+  const ok=await appendSelf('alerts',A);
+  const wa=waText(`Hi HB Rental, please alert me about new homes.\nLooking to: ${A.kind==='sale'?'Buy':'Rent'}\nBHK: ${A.bhk||'Any'}\nBudget up to: ${A.max?inr(A.max):'Any'}\nAreas: ${A.areas.join(', ')||'Any'}\nName: ${A.name}`);
+  $('#alForm').innerHTML=ok?`<div class="msg good"><h3>You're on the list, ${esc(A.name)}</h3><p>We'll WhatsApp ${esc(A.phone)} as soon as a matching home is listed.</p></div>`:fallbackHtml('One more step',wa);
+});
+function allAlerts(){return alerts.flatMap(b=>(b.items||[]).map(v=>({...v,_doc:b.id}))).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0))}
+function alertMatches(a){return live().filter(p=>(p.kind||'rent')===a.kind&&p.status!=='rented'&&(!a.max||+p.price<=a.max)&&(!a.bhk||(+a.bhk===1?+p.bhk<=1:+a.bhk===4?+p.bhk>=4:+p.bhk===+a.bhk))&&(!a.areas||!a.areas.length||a.areas.includes(p.locality)))}
+function renderAlerts(){
+  const v=allAlerts(),base=location.href.split('#')[0];
+  $('#alertList').innerHTML=v.length?v.map(x=>{const m=alertMatches(x),a=(st,l,c)=>`<button class="btn sm ${c}" data-aset="${st}" data-d="${esc(x._doc)}" data-v="${esc(x.id)}">${l}</button>`;
+    const msg=`Hi ${x.name}, this is HB Rental. ${m.length?'New homes that match what you asked for:\n'+m.slice(0,5).map(p=>`• ${p.title}, ${p.locality}: ${p.kind==='sale'?inr(p.price):inr(p.price)+'/month'}`).join('\n')+'\nReply to book a visit.':'We are looking out for homes that match your request.'}`;
+    return `<div class="brow"><div><h3>${esc(x.name)} · ${x.kind==='sale'?'Buy':'Rent'}${x.bhk?' · '+esc(x.bhk==='4'?'4+':x.bhk)+' BHK':''}${x.max?' · up to '+esc(inr(x.max)):''}</h3><p>${esc((x.areas||[]).join(', ')||'Any area')} · ${esc(x.phone)} · ${esc(when(x.createdAt))}</p><p><b style="color:var(--acc)">${m.length} matching home${m.length===1?'':'s'}</b>${m.length?': '+esc(m.slice(0,3).map(p=>p.title).join(', '))+(m.length>3?'…':''):''}</p></div>
+    <div class="acts"><span class="st ${esc(x.status)}">${esc(cap(x.status))}</span>${waBtn(x.phone,msg)}${x.status==='new'?a('notified','Mark notified',''):''}${x.status!=='closed'?a('closed','Close','ghost'):''}</div></div>`}).join(''):'<div class="empty"><b>No home alerts yet</b>Tenants who use "Get WhatsApp alerts" appear here with matching homes.</div>';
+}
+
+/* ---------- owner rent estimator ---------- */
+$('#eLoc').innerHTML=RATES.map(([l,r])=>`<option value="${esc(l)}">${esc(l)}</option>`).join('')+['Vastrapur','Thaltej','Gota','Chandkheda'].map(l=>`<option value="${esc(l)}">${esc(l)}</option>`).join('')+'<option value="">Other area</option>';
+let estRange=[0,0];
+function estimate(){
+  const l=$('#eLoc').value,r=rateOf(l)||CITY,area=+digits($('#eArea').value)||0,f={'Unfurnished':.92,'Semi-furnished':1,'Fully furnished':1.12}[$('#eFurn').value]||1,hx=$('#eType').value==='House'?1.05:1;
+  const mid=r*area*f*hx,lo=Math.round(mid*.92/500)*500,hi=Math.round(mid*1.08/500)*500;estRange=[lo,hi];
+  $('#eOut').innerHTML=area?`${esc(inr(lo))}–${esc(inr(hi))}<small> /month</small>`:'–';
+  $('#eNote').textContent=area?`Based on ${rateOf(l)?l+"'s":'the Ahmedabad'} average of ₹${r}/sq ft (Square Yards, March 2026), adjusted for furnishing. Your exact rent depends on the building, floor and condition.`:'Enter the size to see an estimate.';
+}
+$('#estForm').addEventListener('input',estimate);$('#estForm').addEventListener('change',estimate);estimate();
+$('#eLead').addEventListener('submit',async e=>{
+  e.preventDefault();const err=$('#eErr');err.textContent='';
+  const L={id:rid(),name:$('#eName').value.trim(),phone:digits($('#ePhone').value),kind:'rent',type:$('#eType').value,locality:$('#eLoc').value||'Other',city:'Ahmedabad',bhk:$('#eBhk').value,area:+digits($('#eArea').value)||0,furnishing:$('#eFurn').value,estLow:estRange[0],estHigh:estRange[1],source:'Rent estimator',status:'new',createdAt:Date.now()};
+  if(L.name.length<2){err.textContent='Enter your name.';return}
+  if(L.phone.length<10){err.textContent='Enter a valid 10-digit mobile number.';return}
+  const b=$('#eGo');b.disabled=true;b.textContent='Sending…';
+  const ok=await appendSelf('leads',L);
+  const wa=waText(`Hi HB Rental, I'd like to rent out my ${L.bhk} BHK ${L.type} in ${L.locality} (${L.area} sq ft, ${L.furnishing}). Your estimate: ${inr(L.estLow)}–${inr(L.estHigh)}/month.\nName: ${L.name}\nPhone: ${L.phone}`);
+  $('#eLead').innerHTML=ok?`<b style="font-weight:600">Thank you, ${esc(L.name)}. Our team will call ${esc(L.phone)} with an exact price and to plan photos.</b>`:fallbackHtml('Almost there',wa);
+});
+
+
+/* ---------- paperwork service ---------- */
+const SVC=[['key','Rent agreement drafting','A clear agreement covering rent, deposit, notice period and maintenance, checked by our team.'],['cal','Registration help','We prepare the papers, book the appointment and guide both parties through registration.'],['check','Tenant police verification','We file the tenant verification so the owner stays compliant from day one.'],['shield','Deposit Shield move-in report','Dated photos and video of every room at handover, approved by owner and tenant on WhatsApp.']];
+let svcPick=new Set([0]);
+function renderSvc(){const pr=settings.svcPrices||[];$('#svcList').innerHTML=SVC.map(([i,b,s],k)=>`<label><input type="checkbox" data-svc="${k}"${svcPick.has(k)?' checked':''}><span class="ic">${ic(i)}</span><b>${esc(b)}</b><span>${esc(s)}</span><strong>${k===3?'Free with every HB move-in':pr[k]?esc(inr(+pr[k])):'Price on request'}</strong></label>`).join('')}
+$('#svcList').addEventListener('change',e=>{const k=+e.target.dataset.svc;e.target.checked?svcPick.add(k):svcPick.delete(k)});
+$('#pwForm').addEventListener('submit',async e=>{
+  e.preventDefault();const err=$('#pwErr');err.textContent='';
+  const S={id:rid(),role:$('#pwRole').value,services:[...svcPick].sort().map(k=>SVC[k][1]),area:$('#pwArea').value.trim(),moveIn:$('#pwDate').value,name:$('#pwName').value.trim(),phone:digits($('#pwPhone').value),ref:normRef($('#pwRef').value),status:'new',createdAt:Date.now()};
+  if(!S.services.length){err.textContent='Pick at least one service.';return}
+  if(S.name.length<2){err.textContent='Enter your name.';return}
+  if(S.phone.length<10){err.textContent='Enter a valid 10-digit mobile number.';return}
+  const b=$('#pwGo');b.disabled=true;b.textContent='Sending…';
+  const ok=await appendSelf('services',S);
+  const wa=waText(`Hi HB Rental, I need help with: ${S.services.join(', ')}.\nI am the ${S.role.toLowerCase()}${S.area?' · Area: '+S.area:''}${S.moveIn?' · Move-in: '+fdate(S.moveIn):''}\nName: ${S.name}\nPhone: ${S.phone}${S.ref?'\nReferral code: '+S.ref:''}`);
+  $('#pwForm').innerHTML=ok?`<div class="msg good"><h3>Request received, ${esc(S.name)}</h3><p>Our team will call ${esc(S.phone)} about ${esc(S.services.join(', ').toLowerCase())}.</p></div>`:fallbackHtml('One more step',wa);
+});
+function allSvc(){return svcs.flatMap(b=>(b.items||[]).map(v=>({...v,_doc:b.id}))).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0))}
+function renderSvcAdmin(){
+  const v=allSvc();
+  $('#svcAdmin').innerHTML=v.length?v.map(x=>{const a=(st,l,c)=>`<button class="btn sm ${c}" data-sset="${st}" data-d="${esc(x._doc)}" data-v="${esc(x.id)}">${l}</button>`;
+    return `<div class="brow"><div><h3>${esc(x.name)} · ${esc(x.role)}</h3><p>${esc((x.services||[]).join(', '))}</p><p>${esc([x.area,x.moveIn?'move-in '+fdate(x.moveIn):''].filter(Boolean).join(' · '))}${x.area||x.moveIn?' · ':''}Mobile: <b>${esc(x.phone)}</b> · ${esc(when(x.createdAt))}</p></div>
+    <div class="acts"><span class="st ${x.status==='new'?'new':x.status==='done'?'done':'confirmed'}">${esc(cap(x.status==='progress'?'In progress':x.status))}</span>${waBtn(x.phone,`Hi ${x.name}, this is HB Rental about your request for ${(x.services||[]).join(', ').toLowerCase()}.`)}${x.status==='new'?a('progress','Start',''):''}${x.status==='progress'?a('done','Mark done',''):''}${x.status!=='done'&&x.status!=='closed'?a('closed','Close','ghost'):''}</div></div>`}).join(''):'<div class="empty"><b>No paperwork requests yet</b>Requests from the rent agreement section appear here.</div>';
+}
+
+
+/* ---------- refer and earn ---------- */
+let refs=[];
+const normRef=s=>{s=String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'');return s.length>=4&&s.length<=16?s:''};
+let incomingRef='';try{incomingRef=normRef(new URLSearchParams(location.search).get('ref')||(location.hash.match(/ref=([A-Za-z0-9]+)/)||[])[1]);if(incomingRef)localStorage.setItem('hbref',incomingRef);else incomingRef=normRef(localStorage.getItem('hbref'))}catch(x){}
+function fillRef(){if(incomingRef)$$('.refin').forEach(i=>{if(!i.value)i.value=incomingRef})}
+const refReward=()=>+settings.refReward||2000,refDiscPct=()=>Math.min(100,+settings.refDisc||80);
+const refDiscTxt=()=>refDiscPct()+'% off';
+function makeCode(name,phone){const n=name.toUpperCase().replace(/[^A-Z]/g,'').slice(0,4)||'HOME';return'HB'+n+phone.slice(-4)}
+function renderRef(){
+  $('#refEarn').textContent=inr(refReward());$('#refDisc').textContent=refDiscTxt();
+  $('#rfabT').textContent='Refer & earn '+inr(refReward());
+  $('#refTerms').textContent=`You get ${inr(refReward())} when your friend moves in or signs a rent agreement through HB Rental. Your friend gets ${refDiscPct()}% off our brokerage. One reward per friend.`;
+  fillRef();
+}
+function shareText(code){const u=settings.siteUrl?`\n${settings.siteUrl.replace(/\/$/,'')}/?ref=${code}`:'';return`I found my home with HB Rental, Ahmedabad. Real photos, upfront costs and no fake listings. Use my code ${code} when you book a visit and get ${refDiscPct()}% off brokerage.${u}`}
+$('#refForm').addEventListener('submit',async e=>{
+  e.preventDefault();const err=$('#rErr');err.textContent='';
+  const name=$('#refName').value.trim(),phone=digits($('#refPhone').value);
+  if(name.length<2){err.textContent='Enter your name.';return}
+  if(phone.length<10){err.textContent='Enter a valid 10-digit mobile number.';return}
+  const b=$('#refGo');b.disabled=true;b.textContent='Creating…';
+  const R={id:rid(),code:makeCode(name,phone),name,phone,status:'active',createdAt:Date.now()};
+  const ok=await appendSelf('referrals',R);
+  const share='https://wa.me/?text='+encodeURIComponent(shareText(R.code));
+  const reg=waText(`Hi HB Rental, please register my referral code ${R.code}.\nName: ${R.name}\nPhone: ${R.phone}`);
+  $('#refBox').innerHTML=`<div style="display:grid;gap:12px"><h3 style="margin:0;font-size:20px">Your code, ${esc(name)}</h3><div class="rcode" id="rCode">${esc(R.code)}</div>
+  <div class="racts"><a class="btn rbtn" href="${esc(share)}" target="_blank" rel="noopener">${ic('wa')}Share on WhatsApp</a><button class="btn ghost" type="button" id="rCopy"><svg class="i"><use href="#i-copy"/></svg>Copy code</button></div>
+  ${ok?'':`<p class="rterms">One more step: send your code to our team so we can track your rewards.</p>${reg?`<a class="btn ghost" href="${esc(reg)}" target="_blank" rel="noopener">${ic('wa')}Register my code</a>`:''}`}
+  <p class="rterms">${esc($('#refTerms')?.textContent||'')}</p></div>`;
+  $('#rCopy').addEventListener('click',()=>{try{navigator.clipboard.writeText(R.code).then(()=>toast('Code copied'),()=>toast(R.code))}catch(x){toast(R.code)}});
+});
+function refRows(){
+  const uses=[...allVisits().map(x=>({...x,_k:'Visit',_t:x.propertyTitle})),...allLeads().map(x=>({...x,_k:'Owner listing',_t:x.locality})),...allSvc().map(x=>({...x,_k:'Paperwork',_t:(x.services||[]).join(', ')}))].filter(x=>x.ref);
+  return refs.flatMap(b=>(b.items||[]).map(v=>({...v,_doc:b.id}))).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0)).map(r=>({...r,uses:uses.filter(u=>u.ref===r.code)}));
+}
+function renderRefAdmin(){
+  const v=refRows();if(!$('#refAdmin'))return;
+  $('#refAdmin').innerHTML=v.length?v.map(r=>`<div class="brow"><div><h3>${esc(r.name)} · <span style="color:var(--acc)">${esc(r.code)}</span></h3><p>Mobile: <b>${esc(r.phone)}</b> · joined ${esc(when(r.createdAt))}</p>
+    <p>${r.uses.length?r.uses.map(u=>`${esc(u._k)}: ${esc(u.name)}${u._t?' ('+esc(u._t)+')':''} · ${esc(cap(u.status||''))}`).join('<br>'):'No friends have used this code yet.'}</p></div>
+    <div class="acts"><span class="st ${r.status==='paid'?'done':r.uses.length?'new':'confirmed'}">${r.status==='paid'?'Reward paid':r.uses.length?r.uses.length+' referred':'Active'}</span>${waBtn(r.phone,`Hi ${r.name}, this is HB Rental about your referral code ${r.code}.`)}${r.uses.length&&r.status!=='paid'?`<button class="btn sm" data-rset="paid" data-d="${esc(r._doc)}" data-v="${esc(r.id)}">Mark reward paid</button>`:''}</div></div>`).join(''):'<div class="empty"><b>No referral codes yet</b>People who take a code in the Refer &amp; earn section appear here.</div>';
+}
+renderRef();
+try{new IntersectionObserver(es=>es.forEach(e=>$('#rfab').classList.toggle('away',e.isIntersecting||!$('#home')?.offsetParent))).observe($('#refer'))}catch(x){}
+
+/* ---------- owner report ---------- */
+function reportData(p){
+  const v=allVisits().filter(x=>x.propertyId===p.id),now=Date.now(),today=ymd(new Date());
+  const days=Math.max(1,Math.round((now-(+p.createdAt||now))/864e5));
+  const up=v.filter(x=>x.date>=today&&(x.status==='pending'||x.status==='confirmed')).sort((a,b)=>(a.date+a.slot).localeCompare(b.date+b.slot));
+  const done=v.filter(x=>x.status==='done').length,conf=v.filter(x=>x.status==='confirmed'||x.status==='done').length;
+  const r=rateOf(p.locality),psqf=(p.kind!=='sale'&&+p.area)?p.price/p.area:null,diff=(r&&psqf)?Math.round((psqf/r-1)*100):null;
+  const pos=diff==null?null:diff>8?`${diff}% above the ${p.locality} average`:diff<-8?`${-diff}% below the ${p.locality} average`:`in line with the ${p.locality} average`;
+  const notes=[];
+  if(diff!=null&&diff>8)notes.push('The rent is above the area average. A small reduction could bring more visits.');
+  if(!v.length&&days>=7)notes.push('No visit requests yet. We will push this home to tenants on our alert list and refresh the photos.');
+  if(v.length&&!done)notes.push('Visits are being requested. We are confirming slots with tenants.');
+  if(done)notes.push(`${done} visit${done>1?'s':''} completed. We are following up with interested tenants.`);
+  if(isStale(p))notes.push('Please confirm the home is still available so it stays on the site.');
+  return{v,days,up,done,conf,psqf,r,pos,notes};
+}
+function reportText(p,d){
+  const o=owners[p.id]||{};
+  return `Hi${o.name?' '+o.name:''}, here is your HB Rental update for "${p.title}" (${p.locality}).\n\n`+
+  `• On HB Rental for ${d.days} day${d.days>1?'s':''}\n• Visit requests: ${d.v.length}\n• Confirmed or completed: ${d.conf}\n`+
+  (d.up.length?`• Upcoming visits: ${d.up.slice(0,3).map(x=>fdate(x.date)+' '+x.slot).join('; ')}\n`:'')+
+  (d.pos?`• Price: ${p.kind==='sale'?inr(p.price):inr(p.price)+'/month'}, ${d.pos}\n`:'')+
+  (d.notes.length?`\nNext steps:\n${d.notes.map(n=>'- '+n).join('\n')}\n`:'')+`\nThank you for listing with HB Rental.`;
+}
+function openReport(id){
+  const p=props.find(x=>x.id===id);if(!p)return;const d=reportData(p),o=owners[id]||{},txt=reportText(p,d);
+  $('#reportBody').innerHTML=`<p style="color:var(--acc);font-weight:600;margin:0">Owner report · ${esc(new Date().toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}))}</p><h2>${esc(p.title)}</h2><p class="sub2">${esc([p.locality,p.city].filter(Boolean).join(', '))} · ${esc(p.kind==='sale'?inr(p.price):inr(p.price)+'/month')}</p>
+  <div class="kv"><div class="hl"><b>${d.v.length}</b><span>visit requests</span></div><div><b>${d.conf}</b><span>confirmed or completed</span></div><div><b>${d.up.length}</b><span>upcoming visits</span></div><div><b>${d.days}</b><span>days on HB Rental</span></div></div>
+  ${d.pos?`<h4>Price position</h4><p style="color:var(--mute);margin:0">₹${d.psqf.toFixed(1)}/sq ft, ${esc(d.pos)} (₹${d.r}/sq ft, Square Yards March 2026).</p>`:''}
+  ${d.up.length?`<h4>Upcoming visits</h4><ul>${d.up.slice(0,5).map(x=>`<li>${esc(fdate(x.date))}, ${esc(x.slot)} · ${esc(cap(x.status))}</li>`).join('')}</ul>`:''}
+  ${d.notes.length?`<h4>Next steps</h4><ul>${d.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}
+  <div class="own"><label class="f">Owner name<input id="rpN" value="${esc(o.name)}"></label><label class="f">Owner WhatsApp<input id="rpP" inputmode="tel" value="${esc(o.phone)}"></label><button class="btn ghost sm" type="button" id="rpSave">Save</button></div>
+  <div class="acts" style="justify-content:flex-start;margin-top:16px"><a class="btn" id="rpWa" target="_blank" rel="noopener">${ic('wa')}Send on WhatsApp</a><button class="btn ghost" type="button" id="rpCopy">Copy report</button></div>
+  <p style="color:var(--mute);font-size:12px;margin-top:10px">Tenant names and numbers are never included in owner reports.</p>`;
+  const setWa=()=>{const n=waNum($('#rpP').value);$('#rpWa').href=(n.length>=11?'https://wa.me/'+n:'https://wa.me/')+'?text='+encodeURIComponent(reportText(p,d))};setWa();$('#rpP').addEventListener('input',setWa);
+  $('#rpSave').addEventListener('click',async()=>{try{await db.doc('owners/'+id).set({name:$('#rpN').value.trim(),phone:digits($('#rpP').value),updatedAt:Date.now()});owners[id]={name:$('#rpN').value.trim(),phone:digits($('#rpP').value)};toast('Owner contact saved')}catch(x){toast('Could not save')}});
+  $('#rpCopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(reportText(p,d));toast('Report copied')}catch(x){toast('Copy not allowed here')}});
+  $('#report').classList.remove('hide');document.body.style.overflow='hidden';
+}
+
+/* ---------- data ---------- */
+renderGrid();renderAreas();renderTrust();renderSvc();applyLang();route();
+(async()=>{
+  const timer=setTimeout(()=>{if(!loaded)$('#listSub').textContent='Listings are taking a while to load. Check your connection.'},10000);
+  try{user=await claude.use('user')}catch(x){user=null}
+  try{db=await claude.use('db')}catch(x){db=null}
+  if(!db){clearTimeout(timer);loaded=true;$('#listSub').textContent='Sign in to Claude to browse listings and book visits.';renderAll();renderMine();return}
+  if(user){try{uid=await user.id()}catch(x){}try{isAdmin=!!(await user.canEdit())}catch(x){}try{canWrite=await user.can('data.write')}catch(x){}}
+  if(isAdmin){$('#adminLink').classList.remove('hide');try{assets=await claude.use('assets')}catch(x){}}
+  db.collection('properties').onSnapshot(s=>{props=s.docs.map(d=>({...d.data(),id:d.id}));if(!s.metadata.fromCache){loaded=true;clearTimeout(timer)}else if(props.length)loaded=true;renderAll();if(cur){const n=props.find(p=>p.id===cur.id);if(n)cur=n}if(!cur)route()},err=>{clearTimeout(timer);loaded=true;$('#listSub').textContent='Listings could not be loaded right now.';renderAll()});
+  db.doc('settings/site').onSnapshot(s=>{settings=s.exists?{...s.data()}:{};renderFoot();renderRef()},()=>{});
+  if(uid)db.doc('bookings/'+uid).onSnapshot(s=>{myVisits=s.exists?((s.data()||{}).visits||[]):[];renderMine()},()=>{});
+  if(isAdmin){
+    db.collection('bookings').onSnapshot(s=>{books=s.docs.map(d=>({id:d.id,raw:d.data(),visits:(d.data()||{}).visits||[]}));renderKpis();renderBooks()},()=>{});
+    db.collection('services').onSnapshot(s=>{svcs=s.docs.map(d=>({id:d.id,raw:d.data(),items:(d.data()||{}).items||[]}));renderKpis();renderSvcAdmin()},()=>{});
+    db.collection('referrals').onSnapshot(s=>{refs=s.docs.map(d=>({id:d.id,raw:d.data(),items:(d.data()||{}).items||[]}));renderKpis();renderRefAdmin()},()=>{});
+    db.collection('owners').onSnapshot(s=>{owners={};s.docs.forEach(d=>owners[d.id]=d.data())},()=>{});
+    db.collection('alerts').onSnapshot(s=>{alerts=s.docs.map(d=>({id:d.id,raw:d.data(),items:(d.data()||{}).items||[]}));renderKpis();renderAlerts()},()=>{});
+    db.collection('leads').onSnapshot(s=>{leads=s.docs.map(d=>({id:d.id,raw:d.data(),items:(d.data()||{}).items||[]}));renderKpis();renderLeads()},()=>{});
+  }
+  route();
+})();
+}
+</script>
 </body>
 </html>
